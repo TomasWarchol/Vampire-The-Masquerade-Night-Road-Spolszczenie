@@ -1,7 +1,8 @@
 ﻿param(
     [string]$KatalogGry = "",
     [switch]$Przywroc,
-    [switch]$BezPauzy
+    [switch]$BezPauzy,
+    [switch]$BezPytan
 )
 
 $ErrorActionPreference = "Stop"
@@ -1370,18 +1371,23 @@ function Znajdz-ResourcesWKatalogu {
     if ([string]::IsNullOrWhiteSpace($Sciezka)) { return $null }
     $wyczyszczona = $Sciezka.Trim().Trim('"').Trim("'")
     if ([string]::IsNullOrWhiteSpace($wyczyszczona)) { return $null }
-    if ((Test-Path -LiteralPath $wyczyszczona -PathType Leaf) -and ((Split-Path -Leaf $wyczyszczona) -ieq "app.asar")) {
-        return (Split-Path -Parent $wyczyszczona)
-    }
-    $kandydaci = @(
-        (Join-Path $wyczyszczona "resources"),
-        $wyczyszczona
-    )
-    foreach ($res in $kandydaci) {
-        if ((Test-Path -LiteralPath (Join-Path $res "app.asar") -PathType Leaf) -or
-            (Test-Path -LiteralPath (Join-Path $res "app.asar.oryginal") -PathType Leaf)) {
-            return $res
+    try {
+        if ([System.IO.File]::Exists($wyczyszczona) -and
+            ([System.IO.Path]::GetFileName($wyczyszczona) -ieq "app.asar")) {
+            return [System.IO.Path]::GetDirectoryName($wyczyszczona)
         }
+        $kandydaci = @(
+            ([System.IO.Path]::Combine($wyczyszczona, "resources")),
+            $wyczyszczona
+        )
+        foreach ($res in $kandydaci) {
+            if ([System.IO.File]::Exists([System.IO.Path]::Combine($res, "app.asar")) -or
+                [System.IO.File]::Exists([System.IO.Path]::Combine($res, "app.asar.oryginal"))) {
+                return $res
+            }
+        }
+    } catch {
+        return $null
     }
     return $null
 }
@@ -1398,54 +1404,76 @@ function Wykryj-KatalogGrySteam {
         }
     }
     foreach ($envDir in @(${env:ProgramFiles(x86)}, $env:ProgramFiles, $env:LOCALAPPDATA)) {
-        if ($envDir) { $kandydaciSteam.Add((Join-Path $envDir "Steam")) }
+        if (-not [string]::IsNullOrWhiteSpace($envDir)) {
+            $kandydaciSteam.Add([System.IO.Path]::Combine($envDir, "Steam"))
+        }
     }
-    foreach ($litera in @("C", "D", "E", "F", "G")) {
-        $kandydaciSteam.Add("${litera}:\Steam")
-        $kandydaciSteam.Add("${litera}:\SteamLibrary")
-        $kandydaciSteam.Add("${litera}:\Games\Steam")
-    }
+    try {
+        foreach ($drv in [System.IO.DriveInfo]::GetDrives()) {
+            try {
+                if ($drv.IsReady -and ($drv.DriveType -eq [System.IO.DriveType]::Fixed -or $drv.DriveType -eq [System.IO.DriveType]::Removable)) {
+                    $root = $drv.RootDirectory.FullName
+                    $kandydaciSteam.Add([System.IO.Path]::Combine($root, "Steam"))
+                    $kandydaciSteam.Add([System.IO.Path]::Combine($root, "SteamLibrary"))
+                    $kandydaciSteam.Add([System.IO.Path]::Combine($root, "Games\Steam"))
+                }
+            } catch {}
+        }
+    } catch {}
 
     $biblioteki = New-Object System.Collections.Generic.List[string]
     $widziane = New-Object System.Collections.Generic.HashSet[string]([System.StringComparer]::OrdinalIgnoreCase)
 
     $dodajBib = {
         param([string]$p)
-        if (-not [string]::IsNullOrWhiteSpace($p) -and (Test-Path -LiteralPath $p -PathType Container)) {
-            $pelna = [System.IO.Path]::GetFullPath($p)
-            if ($widziane.Add($pelna)) { $biblioteki.Add($pelna) }
-        }
+        if ([string]::IsNullOrWhiteSpace($p)) { return }
+        try {
+            if ([System.IO.Directory]::Exists($p)) {
+                $pelna = [System.IO.Path]::GetFullPath($p)
+                if ($widziane.Add($pelna)) { $biblioteki.Add($pelna) }
+            }
+        } catch {}
     }
 
     foreach ($k in $kandydaciSteam) {
+        if ([string]::IsNullOrWhiteSpace($k)) { continue }
+        try {
+            if (-not [System.IO.Directory]::Exists($k)) { continue }
+        } catch {
+            continue
+        }
         & $dodajBib $k
         foreach ($vdfRel in @("steamapps\libraryfolders.vdf", "config\libraryfolders.vdf")) {
-            $vdf = Join-Path $k $vdfRel
-            if (Test-Path -LiteralPath $vdf -PathType Leaf) {
-                $txt = [System.IO.File]::ReadAllText($vdf, [System.Text.Encoding]::UTF8)
-                $matches = [regex]::Matches($txt, '"path"\s+"([^"]+)"', [System.Text.RegularExpressions.RegexOptions]::IgnoreCase)
-                foreach ($m in $matches) {
-                    $sc = $m.Groups[1].Value.Replace("\\", "\")
-                    & $dodajBib $sc
+            try {
+                $vdf = [System.IO.Path]::Combine($k, $vdfRel)
+                if ([System.IO.File]::Exists($vdf)) {
+                    $txt = [System.IO.File]::ReadAllText($vdf, [System.Text.Encoding]::UTF8)
+                    $matches = [regex]::Matches($txt, '"path"\s+"([^"]+)"', [System.Text.RegularExpressions.RegexOptions]::IgnoreCase)
+                    foreach ($m in $matches) {
+                        $sc = $m.Groups[1].Value.Replace("\\", "\")
+                        & $dodajBib $sc
+                    }
                 }
-            }
+            } catch {}
         }
     }
 
     foreach ($bib in $biblioteki) {
-        $common = Join-Path $bib "steamapps\common"
-        if (-not (Test-Path -LiteralPath $common -PathType Container)) { continue }
-        $podkatalogi = Get-ChildItem -LiteralPath $common -Directory -ErrorAction SilentlyContinue | Sort-Object Name
-        foreach ($pod in $podkatalogi) {
-            if ($pod.Name -match "vampire" -and $pod.Name -match "night road") {
-                if (Znajdz-ResourcesWKatalogu -Sciezka $pod.FullName) { return $pod.FullName }
+        try {
+            $common = [System.IO.Path]::Combine($bib, "steamapps\common")
+            if (-not [System.IO.Directory]::Exists($common)) { continue }
+            $podkatalogi = Get-ChildItem -LiteralPath $common -Directory -ErrorAction SilentlyContinue | Sort-Object Name
+            foreach ($pod in $podkatalogi) {
+                if ($pod.Name -match "vampire" -and $pod.Name -match "night road") {
+                    if (Znajdz-ResourcesWKatalogu -Sciezka $pod.FullName) { return $pod.FullName }
+                }
             }
-        }
-        foreach ($pod in $podkatalogi) {
-            if ($pod.Name -match "night road") {
-                if (Znajdz-ResourcesWKatalogu -Sciezka $pod.FullName) { return $pod.FullName }
+            foreach ($pod in $podkatalogi) {
+                if ($pod.Name -match "night road") {
+                    if (Znajdz-ResourcesWKatalogu -Sciezka $pod.FullName) { return $pod.FullName }
+                }
             }
-        }
+        } catch {}
     }
     return $null
 }
@@ -1462,7 +1490,7 @@ if ([string]::IsNullOrWhiteSpace($KatalogGry)) {
     $KatalogGry = Wykryj-KatalogGrySteam
     if ($KatalogGry) {
         Write-Host "Wykryto instalację gry: $KatalogGry"
-    } elseif ($BezPauzy) {
+    } elseif ($BezPytan) {
         Write-Host "BŁĄD: Nie wykryto automatycznie folderu gry. Podaj ścieżkę parametrem -KatalogGry." -ForegroundColor Red
         exit 1
     } else {

@@ -83,10 +83,10 @@ Aby przywrócić oryginał:
 --------------------------------------------------------------------------------
 
 Strona projektu / aktualizacje:
-  https://github.com/TomasWarchol/Vampire-The-Masquerade-Road-Night-Spolszczenie
+  https://github.com/TomasWarchol/Vampire-The-Masquerade-Night-Road-Spolszczenie
 
 Bezpośrednie pobranie najnowszej paczki ZIP:
-  https://github.com/TomasWarchol/Vampire-The-Masquerade-Road-Night-Spolszczenie/archive/refs/heads/main.zip
+  https://github.com/TomasWarchol/Vampire-The-Masquerade-Night-Road-Spolszczenie/archive/refs/heads/main.zip
 
 
 --------------------------------------------------------------------------------
