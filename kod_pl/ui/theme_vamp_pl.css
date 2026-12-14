@@ -1,0 +1,851 @@
+/* Opcjonalny widok „Nocna Trasa (V5)” dla Vampire: The Masquerade — Night Road
+ * Dwie wersje: Ciemna (html.nr-theme-vamp-dark) i Jasna (html.nr-theme-vamp-light).
+ * Aktywowany wyłącznie przez klasę html.nr-theme-vamp (zero wpływu na tryby klasyczne).
+ */
+
+/* Neutralizacja elementów pomocniczych w trybach klasycznych */
+.nr-chap-sep {
+  display: none;
+}
+
+.nr-portrait {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  max-width: 100%;
+}
+
+.nr-portrait img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Brak FOUC przy pierwszym malowaniu (blokada 2-sekundowego transition ze style.css) */
+html.nr-theme-boot body {
+  transition: none !important;
+  -webkit-transition: none !important;
+}
+
+/* === TOKENY WSPÓLNE I WARIANT CIEMNY (DOMYŚLNY DLA NOCNEJ TRASY) === */
+html.nr-theme-vamp,
+html.nr-theme-vamp body,
+html.nr-theme-vamp.nr-theme-vamp-dark,
+html.nr-theme-vamp.nr-theme-vamp-dark body,
+html.nr-theme-vamp.nr-theme-vamp-dark body.nightmode,
+html.nr-theme-vamp.nr-theme-vamp-dark body.whitemode {
+  --v-viewport: #0E0C10;
+  --v-vignette: radial-gradient(ellipse 85% 45% at 50% 0%, rgba(44, 30, 52, 0.42), transparent 72%);
+  --v-sheet: #19161B;
+  --v-sheet-border: #2B242D;
+  --v-sheet-border-top: #382E3A;
+  --v-sheet-shadow: none;
+  --v-corner: rgba(140, 45, 58, 0.65);
+
+  --v-text: #C6BCB0;
+  --v-text-hi: #E2D8CA;
+  --v-em: #DFD2C1;
+  --v-muted: #9A8F84;
+  --v-link: #D6888F;
+  --v-link-hover: #E8A7AD;
+
+  --v-btn-bg: #1B171E;
+  --v-btn-text: #D2C7B8;
+  --v-btn-border: #2B242D;
+  --v-btn-hover-border: #C93B42;
+  --v-btn-hover-text: #E2D8CA;
+  --v-btn-ret-border: #8C2D3A;
+  --v-btn-ret-text: #E05A61;
+
+  --v-choice-bg: #1F1B22;
+  --v-choice-border: #2B242D;
+  --v-choice-text: #D2C7B8;
+  --v-choice-hover-bg: #251F28;
+  --v-choice-hover-border: #3E3341;
+  --v-choice-hover-bar: #6B2832;
+  --v-choice-sel-bg: #29181F;
+  --v-choice-sel-border: #8C2D3A;
+  --v-choice-sel-bar: #C93B42;
+  --v-choice-sel-text: #E2D8CA;
+  --v-choice-kb-bg: #3A1B24;
+  --v-choice-kb-border: #C93B42;
+  --v-choice-kb-bar: #E05A61;
+  --v-choice-kb-text: #E8DDD0;
+  --v-choice-dis-bg: #1A171D;
+  --v-choice-num: #9A8F84;
+  --v-choice-num-sel: #E05A61;
+  --v-choice-num-dis: #6F656D;
+
+  --v-next-bg: #5C1B24;
+  --v-next-border: #8C2D3A;
+  --v-next-text: #E5D9CC;
+  --v-next-hover-bg: #74232F;
+  --v-next-hover-border: #C93B42;
+  --v-next-hover-text: #F0E6DA;
+
+  --v-stat-bg: #262029;
+  --v-stat-border: #382E3A;
+  --v-stat-text: #E2D8CA;
+  --v-stat-val: #8C2D3A;
+  --v-stat-opp: #313044;
+
+  --v-input-bg: #131015;
+  --v-input-text: #E2D8CA;
+  --v-input-border: #3A303D;
+
+  --v-kbd-bg: #19161B;
+  --v-kbd-text: #D2C7B8;
+  --v-kbd-border: #382E3A;
+  --v-kbd-key-bg: #241F27;
+  --v-kbd-key-border: #3E3341;
+
+  --v-chap-line: linear-gradient(90deg, transparent, #5C1F27, transparent);
+  --v-portrait-bg: #100E12;
+  --v-portrait-border: #3A2B36;
+  --v-portrait-shadow: none;
+  --v-portrait-inset: inset 0 0 26px rgba(14, 12, 16, 0.72);
+
+  --v-hunger-line: #B82935;
+  --v-hunger-pulse-lo: #6E1C25;
+  --v-hunger-pulse-hi: #C93B42;
+
+  --v-preview-bg: #141116;
+  --v-preview-border: #2F2632;
+
+  /* HUD V5 (ciemny) */
+  --nr-bg: #131015;
+  --nr-tab-bg: #1B171E;
+  --nr-border: #2B242D;
+  --nr-divider: rgba(210, 199, 184, 0.12);
+  --nr-text: #DDD3C6;
+  --nr-muted: #AEA298;
+  --nr-dot-empty: #65586C;
+  --nr-accent: #C93B42;
+  --nr-warn: #E05A61;
+  --nr-amber: #DFA663;
+  --nr-sec-status: #E5636B;
+  --nr-sec-status-bg: rgba(201, 59, 66, 0.06);
+  --nr-sec-resources: #DFA663;
+  --nr-sec-resources-bg: rgba(196, 139, 77, 0.06);
+  --nr-sec-relations: #C6A0EC;
+  --nr-sec-relations-bg: rgba(142, 100, 186, 0.06);
+  --nr-sec-convictions: #7EC7A3;
+  --nr-sec-convictions-bg: rgba(126, 199, 163, 0.06);
+  --nr-conv-dot: #8BD0AE;
+  --nr-sec-attrs: #E2D8C8;
+  --nr-sec-attrs-bg: rgba(210, 199, 184, 0.045);
+  --nr-sec-skills: #8BBCE4;
+  --nr-sec-skills-bg: rgba(91, 141, 184, 0.06);
+  --nr-sec-discs: #EB6E76;
+  --nr-sec-discs-bg: rgba(201, 59, 66, 0.07);
+  --nr-grp-phys: #D89A8E;
+  --nr-grp-soc: #C6A0EC;
+  --nr-grp-ment: #8BBCE4;
+  --nr-skill-dot: #9CC7E8;
+  --nr-rel-good: #7FC99E;
+  --nr-rel-mid: #DFA663;
+  --nr-rel-bad: #E5636B;
+  --nr-shadow: 0 8px 24px rgba(0, 0, 0, 0.50);
+
+  --nr-mini-bg: #131015;
+  --nr-mini-text: #D2C7B8;
+  --nr-mini-border: #2B242D;
+  --nr-mini-hover-border: #8C2D3A;
+  --nr-mini-hover-text: #E2D8CA;
+  --nr-mini-hunger: #E05A61;
+  --nr-scrollbar: #3A3236 #131015;
+}
+
+/* === WARIANT JASNY (PERGAMIN / PODRĘCZNIK V5) === */
+html.nr-theme-vamp.nr-theme-vamp-light,
+html.nr-theme-vamp.nr-theme-vamp-light body,
+html.nr-theme-vamp.nr-theme-vamp-light body.nightmode,
+html.nr-theme-vamp.nr-theme-vamp-light body.whitemode {
+  --v-viewport: #E6DFD5;
+  --v-vignette: radial-gradient(ellipse 85% 45% at 50% 0%, rgba(139, 30, 36, 0.065), transparent 72%);
+  --v-sheet: #F6F1EA;
+  --v-sheet-border: #D6CBBF;
+  --v-sheet-border-top: #C4B5A5;
+  --v-sheet-shadow: 0 8px 28px rgba(42, 28, 24, 0.08);
+  --v-corner: rgba(139, 30, 36, 0.48);
+
+  --v-text: #383034;
+  --v-text-hi: #1D1518;
+  --v-em: #4A3C42;
+  --v-muted: #6E625D;
+  --v-link: #8B1E24;
+  --v-link-hover: #A62632;
+
+  --v-btn-bg: #EDE6DC;
+  --v-btn-text: #2D2529;
+  --v-btn-border: #CFC3B5;
+  --v-btn-hover-border: #8B1E24;
+  --v-btn-hover-text: #7A1B24;
+  --v-btn-ret-border: #8B1E24;
+  --v-btn-ret-text: #8B1E24;
+
+  --v-choice-bg: #EFE8DF;
+  --v-choice-border: #D6CBBF;
+  --v-choice-text: #332B2F;
+  --v-choice-hover-bg: #E7DDD1;
+  --v-choice-hover-border: #BFAEA0;
+  --v-choice-hover-bar: #A8545C;
+  --v-choice-sel-bg: #F3E2E4;
+  --v-choice-sel-border: #A6343F;
+  --v-choice-sel-bar: #8B1E24;
+  --v-choice-sel-text: #1D1518;
+  --v-choice-kb-bg: #EAD2D5;
+  --v-choice-kb-border: #8B1E24;
+  --v-choice-kb-bar: #7A1B24;
+  --v-choice-kb-text: #1D1518;
+  --v-choice-dis-bg: #EAE3DA;
+  --v-choice-num: #6E625D;
+  --v-choice-num-sel: #8B1E24;
+  --v-choice-num-dis: #9B908A;
+
+  --v-next-bg: #7A1B24;
+  --v-next-border: #5E131B;
+  --v-next-text: #FAF4EE;
+  --v-next-hover-bg: #94222D;
+  --v-next-hover-border: #7A1B24;
+  --v-next-hover-text: #FFFFFF;
+
+  --v-stat-bg: #7E726D;
+  --v-stat-border: #6E615C;
+  --v-stat-text: #FAF5EF;
+  --v-stat-val: #9E1F28;
+  --v-stat-opp: #4B587A;
+
+  --v-input-bg: #FCF9F5;
+  --v-input-text: #272125;
+  --v-input-border: #C4B6A7;
+
+  --v-kbd-bg: #F6F1EA;
+  --v-kbd-text: #2D2529;
+  --v-kbd-border: #CFC3B5;
+  --v-kbd-key-bg: #EDE6DC;
+  --v-kbd-key-border: #C4B6A7;
+
+  --v-chap-line: linear-gradient(90deg, transparent, rgba(139, 30, 36, 0.65), transparent);
+  --v-portrait-bg: #EAE2D8;
+  --v-portrait-border: #C5B7A8;
+  --v-portrait-shadow: 0 4px 14px rgba(38, 28, 32, 0.14);
+  --v-portrait-inset: inset 0 0 0 1px rgba(255, 255, 255, 0.25);
+
+  --v-hunger-line: #A62632;
+  --v-hunger-pulse-lo: #C77C83;
+  --v-hunger-pulse-hi: #9E1F28;
+
+  --v-preview-bg: #EFE8DF;
+  --v-preview-border: #D4C8BA;
+
+  /* HUD V5 (jasny pergamin) */
+  --nr-bg: #EDE6DC;
+  --nr-tab-bg: #E3DAD0;
+  --nr-border: #D0C3B4;
+  --nr-divider: rgba(45, 32, 26, 0.12);
+  --nr-text: #272125;
+  --nr-muted: #665B56;
+  --nr-dot-empty: #B5A79B;
+  --nr-accent: #9E1F28;
+  --nr-warn: #A32020;
+  --nr-amber: #8E5718;
+  --nr-sec-status: #9E1F28;
+  --nr-sec-status-bg: rgba(158, 31, 40, 0.06);
+  --nr-sec-resources: #8E5718;
+  --nr-sec-resources-bg: rgba(142, 87, 24, 0.06);
+  --nr-sec-relations: #623B8B;
+  --nr-sec-relations-bg: rgba(98, 59, 139, 0.06);
+  --nr-sec-convictions: #2B6D52;
+  --nr-sec-convictions-bg: rgba(43, 109, 82, 0.06);
+  --nr-conv-dot: #2B6D52;
+  --nr-sec-attrs: #524844;
+  --nr-sec-attrs-bg: rgba(82, 72, 68, 0.05);
+  --nr-sec-skills: #285B85;
+  --nr-sec-skills-bg: rgba(40, 91, 133, 0.06);
+  --nr-sec-discs: #A3222B;
+  --nr-sec-discs-bg: rgba(163, 34, 43, 0.07);
+  --nr-grp-phys: #8B4239;
+  --nr-grp-soc: #623B8B;
+  --nr-grp-ment: #285B85;
+  --nr-skill-dot: #2D6796;
+  --nr-rel-good: #246E46;
+  --nr-rel-mid: #8E5718;
+  --nr-rel-bad: #A32020;
+  --nr-shadow: 0 6px 20px rgba(42, 28, 24, 0.12);
+
+  --nr-mini-bg: #EDE6DC;
+  --nr-mini-text: #272125;
+  --nr-mini-border: #CBBFB1;
+  --nr-mini-hover-border: #8B1E24;
+  --nr-mini-hover-text: #1D1518;
+  --nr-mini-hunger: #9E1F28;
+  --nr-scrollbar: #C4B6A7 #EDE6DC;
+}
+
+/* === WARIANTY KOLORU DIALOGÓW (.nr-mowa) === */
+html.nr-theme-vamp.nr-theme-vamp-dark .nr-mowa                  { color: #D6E0EA; }
+html.nr-theme-vamp.nr-theme-vamp-dark[data-nr-mowa="crimson"] .nr-mowa { color: #E07A82; }
+html.nr-theme-vamp.nr-theme-vamp-dark[data-nr-mowa="v5"] .nr-mowa      { color: #E8C8CE; }
+html.nr-theme-vamp.nr-theme-vamp-dark[data-nr-mowa="silver"] .nr-mowa  { color: #D6E0EA; }
+html.nr-theme-vamp.nr-theme-vamp-dark[data-nr-mowa="pearl"] .nr-mowa   { color: #EFE8DE; }
+html.nr-theme-vamp.nr-theme-vamp-dark[data-nr-mowa="sand"] .nr-mowa    { color: #DFC7A6; }
+html.nr-theme-vamp.nr-theme-vamp-dark[data-nr-mowa="none"] .nr-mowa    { color: inherit; }
+
+html.nr-theme-vamp.nr-theme-vamp-light .nr-mowa                  { color: #1E354A; }
+html.nr-theme-vamp.nr-theme-vamp-light[data-nr-mowa="crimson"] .nr-mowa { color: #8B1E24; }
+html.nr-theme-vamp.nr-theme-vamp-light[data-nr-mowa="v5"] .nr-mowa      { color: #5C1924; }
+html.nr-theme-vamp.nr-theme-vamp-light[data-nr-mowa="silver"] .nr-mowa  { color: #1E354A; }
+html.nr-theme-vamp.nr-theme-vamp-light[data-nr-mowa="pearl"] .nr-mowa   { color: #140F12; }
+html.nr-theme-vamp.nr-theme-vamp-light[data-nr-mowa="sand"] .nr-mowa    { color: #6B4218; }
+html.nr-theme-vamp.nr-theme-vamp-light[data-nr-mowa="none"] .nr-mowa    { color: inherit; }
+
+/* === VIEWPORT I TŁO === */
+html.nr-theme-vamp {
+  background-color: var(--v-viewport);
+  min-height: 100%;
+}
+
+html.nr-theme-vamp::before {
+  content: "";
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 0;
+  background: var(--v-vignette);
+}
+
+html.nr-theme-vamp body,
+html.nr-theme-vamp body.nightmode,
+html.nr-theme-vamp body.whitemode {
+  position: relative;
+  z-index: 1;
+  max-width: min(68ch, calc(100vw - 76px));
+  margin: 18px auto 40px;
+  background-color: transparent;
+  color: var(--v-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+html.nr-theme-vamp body:not(.sans):not(.dyslexia) {
+  font-family: Georgia, Cambria, "Palatino Linotype", serif;
+}
+
+/* === CENTRALNY ARKUSZ CZYTANIA („DOSSIER KURIERA”) === */
+html.nr-theme-vamp .container {
+  box-sizing: border-box;
+  background-color: var(--v-sheet);
+  border: 1px solid var(--v-sheet-border);
+  border-top-color: var(--v-sheet-border-top);
+  border-radius: 6px;
+  box-shadow: var(--v-sheet-shadow);
+  padding: 20px clamp(18px, 3.2vw, 38px) 32px;
+}
+
+/* Filigranowe narożniki dossier w górnych rogach arkusza */
+html.nr-theme-vamp .container::before,
+html.nr-theme-vamp .container::after {
+  content: "";
+  position: absolute;
+  top: -1px;
+  width: 10px;
+  height: 10px;
+  pointer-events: none;
+  border-color: var(--v-corner);
+  border-style: solid;
+}
+
+html.nr-theme-vamp .container::before {
+  left: -1px;
+  border-width: 1px 0 0 1px;
+  border-top-left-radius: 6px;
+}
+
+html.nr-theme-vamp .container::after {
+  right: -1px;
+  border-width: 1px 1px 0 0;
+  border-top-right-radius: 6px;
+}
+
+/* Reaktywna kontrolka wysokiego Głodu (4–5) na górnej krawędzi arkusza i lewego panelu */
+@keyframes nrHungerPulse {
+  0%, 100% { border-top-color: var(--v-hunger-pulse-lo); }
+  50% { border-top-color: var(--v-hunger-pulse-hi); }
+}
+
+html.nr-theme-vamp[data-nr-hunger="4"] .container,
+html.nr-theme-vamp[data-nr-hunger="5"] .container,
+html.nr-theme-vamp[data-nr-hunger="4"] .nr-hud-left .nr-hud-body,
+html.nr-theme-vamp[data-nr-hunger="5"] .nr-hud-left .nr-hud-body {
+  border-top: 2px solid var(--v-hunger-line);
+}
+
+/* Bez .container: silnik ustawia mu inline animation-name (containerslidein) przy zmianie strony,
+   więc „5s infinite” z tej reguły zapętlałoby wjazd arkusza z boku. */
+html.nr-theme-vamp[data-nr-hunger="4"]:not(.nr-no-anim) .nr-hud-left .nr-hud-body,
+html.nr-theme-vamp[data-nr-hunger="5"]:not(.nr-no-anim) .nr-hud-left .nr-hud-body {
+  animation: nrHungerPulse 5s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.nr-theme-vamp[data-nr-hunger="4"] .container,
+  html.nr-theme-vamp[data-nr-hunger="5"] .container,
+  html.nr-theme-vamp[data-nr-hunger="4"] .nr-hud-left .nr-hud-body,
+  html.nr-theme-vamp[data-nr-hunger="5"] .nr-hud-left .nr-hud-body {
+    animation: none !important;
+  }
+}
+
+/* === ERGONOMIA PROZY, DIALOGÓW I LINKÓW === */
+html.nr-theme-vamp #main {
+  line-height: 1.65;
+  letter-spacing: 0.012em;
+}
+
+html.nr-theme-vamp body.sans #main {
+  line-height: 1.6;
+  letter-spacing: normal;
+}
+
+html.nr-theme-vamp body.dyslexia #main {
+  line-height: 1.72;
+}
+
+html.nr-theme-vamp #text p {
+  margin: 0 0 1.05em;
+  text-align: left;
+}
+
+html.nr-theme-vamp .nr-mowa-preview {
+  margin: 12px 0 4px;
+  padding: 13px 16px;
+  border-radius: 5px;
+  background-color: var(--v-preview-bg);
+  border: 1px solid var(--v-preview-border);
+}
+
+html.nr-theme-vamp .nr-mowa-preview p {
+  margin: 0 !important;
+}
+
+html.nr-theme-vamp #text em,
+html.nr-theme-vamp #text i {
+  color: var(--v-em);
+}
+
+html.nr-theme-vamp #text h1,
+html.nr-theme-vamp #text h2 {
+  color: var(--v-text-hi);
+}
+
+html.nr-theme-vamp h1 + p::first-line,
+html.nr-theme-vamp h2 + p::first-line {
+  color: var(--v-text-hi);
+}
+
+html.nr-theme-vamp a,
+html.nr-theme-vamp body.nightmode a,
+html.nr-theme-vamp body.whitemode a {
+  color: var(--v-link);
+}
+
+html.nr-theme-vamp a:hover,
+html.nr-theme-vamp body.nightmode a:hover,
+html.nr-theme-vamp body.whitemode a:hover {
+  color: var(--v-link-hover);
+}
+
+/* === GÓRNY PASEK PRZYCISKÓW === */
+html.nr-theme-vamp #buttons {
+  margin: 0 0 18px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--nr-divider);
+}
+
+html.nr-theme-vamp #buttons button {
+  background: var(--v-btn-bg);
+  color: var(--v-btn-text);
+  border: 1px solid var(--v-btn-border);
+  font-size: 11px;
+  letter-spacing: 0.09em;
+}
+
+html.nr-theme-vamp #buttons button:hover {
+  border-color: var(--v-btn-hover-border);
+  color: var(--v-btn-hover-text);
+  box-shadow: none;
+}
+
+html.nr-theme-vamp #buttons button[data-return] {
+  border-color: var(--v-btn-ret-border);
+  color: var(--v-btn-ret-text);
+}
+
+/* === OBRAZY: INWERSJA ROZDZIAŁÓW, SEPARATOR ANKH, PORTRETY === */
+html.nr-theme-vamp.nr-theme-vamp-dark img.invert,
+html.nr-theme-vamp.nr-theme-vamp-dark body.nightmode img.invert,
+html.nr-theme-vamp.nr-theme-vamp-dark body.whitemode img.invert {
+  -webkit-filter: invert(0.86) sepia(0.18) brightness(0.92) contrast(0.94);
+  filter: invert(0.86) sepia(0.18) brightness(0.92) contrast(0.94);
+}
+
+html.nr-theme-vamp.nr-theme-vamp-light img.invert,
+html.nr-theme-vamp.nr-theme-vamp-light body.nightmode img.invert,
+html.nr-theme-vamp.nr-theme-vamp-light body.whitemode img.invert {
+  -webkit-filter: none;
+  filter: none;
+  opacity: 0.90;
+}
+
+html.nr-theme-vamp .nr-chap-sep {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 4px auto 22px;
+  max-width: 340px;
+}
+
+html.nr-theme-vamp .nr-chap-sep-line {
+  flex: 1 1 auto;
+  height: 1px;
+  background: var(--v-chap-line);
+}
+
+html.nr-theme-vamp .nr-chap-ankh {
+  flex: 0 0 auto;
+  opacity: 0.9;
+}
+
+html.nr-theme-vamp .nr-portrait {
+  position: relative;
+  border: 1px solid var(--v-portrait-border);
+  border-radius: 5px;
+  overflow: hidden;
+  background: var(--v-portrait-bg);
+  box-shadow: var(--v-portrait-shadow);
+}
+
+html.nr-theme-vamp .nr-portrait.aligncenter {
+  display: table;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 1.5em;
+}
+
+html.nr-theme-vamp .nr-portrait.alignleft,
+html.nr-theme-vamp .nr-portrait.alignright {
+  display: inline-block;
+}
+
+html.nr-theme-vamp .nr-portrait::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  pointer-events: none;
+  box-shadow: var(--v-portrait-inset);
+}
+
+/* === KARTY WYBORÓW (BEZ NIEBIESKIEGO #007AFF) === */
+html.nr-theme-vamp .choice {
+  counter-reset: nrChoice;
+  margin: 1.35rem 0 1rem;
+}
+
+html.nr-theme-vamp .choice > div.nr-has-radio {
+  position: relative;
+  counter-increment: nrChoice;
+  min-height: 0;
+  background-color: var(--v-choice-bg);
+  border: 1px solid var(--v-choice-border);
+  border-left: 3px solid transparent;
+  border-radius: 5px;
+  margin-bottom: 8px;
+  color: var(--v-choice-text);
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+html.nr-theme-vamp .choice > div.nr-has-radio:first-child,
+html.nr-theme-vamp .choice > div.nr-has-radio:last-child {
+  border-radius: 5px;
+  border-width: 1px;
+  border-left-width: 3px;
+}
+
+html.nr-theme-vamp .choice > div.nr-has-radio:not(.nr-disabled):hover,
+html.nr-theme-vamp body.nightmode .choice > div.nr-has-radio:not(.nr-disabled):hover,
+html.nr-theme-vamp body.whitemode .choice > div.nr-has-radio:not(.nr-disabled):hover {
+  background-color: var(--v-choice-hover-bg);
+  border-color: var(--v-choice-hover-border);
+  border-left-color: var(--v-choice-hover-bar);
+}
+
+html.nr-theme-vamp .choice > div.nr-has-radio.nr-checked,
+html.nr-theme-vamp body.nightmode .choice > div.nr-has-radio.nr-checked,
+html.nr-theme-vamp body.whitemode .choice > div.nr-has-radio.nr-checked {
+  background-color: var(--v-choice-sel-bg);
+  border-color: var(--v-choice-sel-border);
+  border-left-color: var(--v-choice-sel-bar);
+  color: var(--v-choice-sel-text);
+}
+
+html.nr-theme-vamp .choice > div.selected,
+html.nr-theme-vamp .choice > div.selectedKeyboard,
+html.nr-theme-vamp .choice > div.selectedKeyboard:hover,
+html.nr-theme-vamp body.nightmode .choice > div.selectedKeyboard:hover,
+html.nr-theme-vamp body.whitemode .choice > div.selectedKeyboard:hover {
+  background-color: var(--v-choice-kb-bg);
+  border-color: var(--v-choice-kb-border);
+  border-left-color: var(--v-choice-kb-bar);
+  color: var(--v-choice-kb-text);
+}
+
+html.nr-theme-vamp .choice > div.nr-has-radio input[type="radio"] {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+html.nr-theme-vamp .choice > div.nr-has-radio label {
+  position: relative;
+  padding: 11px 14px 11px 38px;
+  cursor: pointer;
+  display: block;
+}
+
+html.nr-theme-vamp .choice > div.nr-has-radio:nth-child(-n+9) label::before {
+  content: counter(nrChoice);
+  position: absolute;
+  left: 13px;
+  top: 12px;
+  width: 16px;
+  text-align: center;
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  color: var(--v-choice-num);
+}
+
+html.nr-theme-vamp .choice > div.nr-has-radio.nr-checked label::before {
+  color: var(--v-choice-num-sel);
+  font-weight: bold;
+}
+
+html.nr-theme-vamp .choice > div.nr-has-radio.nr-disabled,
+html.nr-theme-vamp body.nightmode .choice > div.nr-has-radio.nr-disabled:hover,
+html.nr-theme-vamp body.whitemode .choice > div.nr-has-radio.nr-disabled:hover {
+  opacity: 0.45;
+  background-color: var(--v-choice-dis-bg);
+  border-color: var(--v-choice-border);
+  border-left-color: transparent;
+  cursor: not-allowed;
+}
+
+html.nr-theme-vamp .choice > div.nr-has-radio.nr-disabled label,
+html.nr-theme-vamp .choice .disabled {
+  color: var(--v-muted);
+  cursor: not-allowed;
+}
+
+html.nr-theme-vamp .choice > div.nr-has-radio.nr-disabled label::before {
+  content: "\2022";
+  color: var(--v-choice-num-dis);
+}
+
+/* Wielokrotny wybór (checkboxy) */
+html.nr-theme-vamp .choice > div:not(.nr-has-radio) {
+  background-color: var(--v-choice-bg);
+  border: 1px solid var(--v-choice-border);
+  border-radius: 5px;
+  margin-bottom: 6px;
+}
+
+html.nr-theme-vamp .choice > div:not(.nr-has-radio):hover,
+html.nr-theme-vamp body.nightmode .choice > div:not(.nr-has-radio):hover,
+html.nr-theme-vamp body.whitemode .choice > div:not(.nr-has-radio):hover {
+  background-color: var(--v-choice-hover-bg);
+  border-color: var(--v-choice-hover-border);
+}
+
+html.nr-theme-vamp input[type="checkbox"],
+html.nr-theme-vamp input[type="radio"] {
+  accent-color: var(--nr-accent);
+}
+
+html.nr-theme-vamp .shuttle {
+  background-color: var(--nr-accent);
+}
+
+/* === PRZYCISK DALEJ (.next) === */
+html.nr-theme-vamp .next,
+html.nr-theme-vamp body.nightmode .next,
+html.nr-theme-vamp body.whitemode .next {
+  background-color: var(--v-next-bg);
+  border: 1px solid var(--v-next-border);
+  color: var(--v-next-text);
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: bold;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  padding: 11px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+}
+
+html.nr-theme-vamp .next:hover,
+html.nr-theme-vamp body.nightmode .next:hover,
+html.nr-theme-vamp body.whitemode .next:hover {
+  background-color: var(--v-next-hover-bg);
+  border-color: var(--v-next-hover-border);
+  color: var(--v-next-hover-text);
+}
+
+html.nr-theme-vamp .next.selectedKeyboard {
+  background-color: var(--v-next-hover-bg);
+  border-color: var(--v-next-hover-border);
+  color: var(--v-next-hover-text);
+}
+
+/* === STATYSTYKI, POLA TEKSTOWE I MODALE === */
+html.nr-theme-vamp .statBar {
+  background-color: var(--v-stat-bg);
+  border: 1px solid var(--v-stat-border);
+  border-radius: 3px;
+  color: var(--v-stat-text);
+}
+
+html.nr-theme-vamp .statValue {
+  background-color: var(--v-stat-val);
+}
+
+html.nr-theme-vamp .opposed {
+  background-color: var(--v-stat-opp);
+}
+
+html.nr-theme-vamp input[type="text"],
+html.nr-theme-vamp input[type="email"],
+html.nr-theme-vamp input[type="password"] {
+  background-color: var(--v-input-bg);
+  color: var(--v-input-text);
+  border: 1px solid var(--v-input-border);
+  border-radius: 4px;
+  padding: 4px 8px;
+}
+
+html.nr-theme-vamp #keyboardShortcuts {
+  background-color: var(--v-kbd-bg);
+  color: var(--v-kbd-text);
+  border: 1px solid var(--v-kbd-border);
+  border-radius: 6px;
+}
+
+html.nr-theme-vamp #keyboardShortcuts .key {
+  background-color: var(--v-kbd-key-bg);
+  border-color: var(--v-kbd-key-border);
+  color: var(--v-text-hi);
+}
+
+html.nr-theme-vamp #keyboardShortcuts button {
+  background-color: var(--v-kbd-key-bg);
+  color: var(--v-kbd-text);
+  border: 1px solid var(--v-kbd-key-border);
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* === INTEGRACJA Z PANELAMI BOCZNYMI HUD V5 === */
+html.nr-theme-vamp .nr-hud {
+  opacity: 0.98;
+  transition: transform 0.22s ease, opacity 0.2s ease;
+}
+
+html.nr-theme-vamp .nr-hud:hover,
+html.nr-theme-vamp .nr-hud:focus-within {
+  opacity: 1;
+}
+
+html.nr-theme-vamp .nr-hud-title {
+  color: var(--v-text-hi);
+}
+
+html.nr-theme-vamp .nr-hud-amber {
+  color: var(--nr-amber);
+  font-variant-numeric: tabular-nums;
+}
+
+html.nr-theme-vamp .nr-hud-body {
+  scrollbar-color: var(--nr-scrollbar);
+}
+
+/* Kompaktowy mini-pasek stanu (gdy panele zwinięte, a włączone w Ustawieniach) */
+html.nr-theme-vamp:not(.nr-hud-disabled) .nr-mini-hud.is-visible {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  position: fixed;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 35;
+  background-color: var(--nr-mini-bg);
+  color: var(--nr-mini-text);
+  border: 1px solid var(--nr-mini-border);
+  border-radius: 999px;
+  padding: 6px 15px;
+  font-family: inherit;
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+  cursor: pointer;
+  box-shadow: var(--nr-shadow);
+  transition: border-color 0.16s ease, color 0.16s ease;
+}
+
+html.nr-theme-vamp:not(.nr-hud-disabled) .nr-mini-hud.is-visible:hover {
+  border-color: var(--nr-mini-hover-border);
+  color: var(--nr-mini-hover-text);
+}
+
+html.nr-theme-vamp .nr-mini-hunger {
+  color: var(--nr-mini-hunger);
+}
+
+html.nr-theme-vamp .nr-mini-sep {
+  opacity: 0.35;
+}
+
+@media (max-width: 600px) {
+  html.nr-theme-vamp body,
+  html.nr-theme-vamp body.nightmode,
+  html.nr-theme-vamp body.whitemode {
+    max-width: calc(100vw - 16px);
+    margin: 8px auto 48px;
+  }
+
+  html.nr-theme-vamp .container {
+    padding: 14px 14px 24px;
+    margin: 0;
+  }
+
+  html.nr-theme-vamp:not(.nr-hud-disabled) .nr-mini-hud.is-visible {
+    font-size: 11px;
+    gap: 7px;
+    padding: 5px 11px;
+    max-width: calc(100vw - 20px);
+    overflow: hidden;
+  }
+}

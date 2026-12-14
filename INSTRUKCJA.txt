@@ -1,0 +1,91 @@
+﻿================================================================================
+  VAMPIRE: THE MASQUERADE — NIGHT ROAD
+  Kompletne Spolszczenie PL (gra podstawowa + oba dodatki DLC)
+================================================================================
+
+To jest fanowskie spolszczenie do gry Vampire: The Masquerade — Night Road
+(razem z dodatkami Usurpers and Outcasts oraz Secrets and Shadows).
+
+Cała historia, wszystkie ścieżki, statystyki, osiągnięcia i menu zostały
+przetłumaczone na język polski z użyciem oficjalnej terminologii Wampira:
+Maskarady (V5).
+
+WAŻNE: Ta paczka to wyłącznie tłumaczenie. Nie zawiera oryginalnych plików gry.
+Aby zainstalować spolszczenie, musisz mieć własną, oryginalną grę na Steamie.
+
+
+--------------------------------------------------------------------------------
+1. JAK ZAINSTALOWAĆ (WINDOWS 10 / 11)
+--------------------------------------------------------------------------------
+
+Nie musisz pobierać żadnych programów ani bibliotek. Wszystko działa od razu.
+
+  1) Rozpakuj pobraną paczkę ZIP w dowolne miejsce na dysku
+     (np. na Pulpit albo do folderu Pobrane).
+  2) Upewnij się, że gra jest całkowicie zamknięta.
+  3) Kliknij dwukrotnie plik: ZAINSTALUJ_SPOLSZCZENIE.bat
+  4) Instalator sam znajdzie grę na Steamie, zrobi bezpieczną kopię zapasową
+     oryginału i wgra polską wersję. Gdy skończy, zamknij okno i odpal grę
+     normalnie przez Steam.
+
+Jeśli instalator nie znajdzie gry automatycznie (np. masz ją w nietypowym
+miejscu), poprosi Cię o wklejenie ścieżki do folderu gry — możesz go po prostu
+przeciągnąć myszką do czarnego okna i nacisnąć Enter.
+
+
+--------------------------------------------------------------------------------
+2. CO ZNAJDZIESZ W GRZE (MENU -> USTAWIENIA)
+--------------------------------------------------------------------------------
+
+Po wejściu do gry otwórz Menu -> Ustawienia. Masz tam kilka nowych opcji:
+
+  - Język gry: Polski / English
+    Możesz w dowolnym momencie przełączyć język bez utraty zapisów.
+
+  - Styl widoku: Nocna Trasa (V5)
+    Nowy, klimatyczny wygląd przygotowany do wygodnego czytania w nocy (wersja
+    ciemna) lub za dnia (wersja jasna), albo powrót do klasycznego tła gry.
+
+  - Kolor dialogów
+    W trybie Nocna Trasa możesz wybrać odcień wyróżniający wypowiedzi postaci
+    lub wyłączyć podświetlenie.
+
+  - Panele boczne V5
+    Opcjonalne paski po bokach ekranu pokazujące na bieżąco Stan, Zasoby,
+    Relacje, Przekonania, Atrybuty, Umiejętności i Dyscypliny (działają z
+    każdym motywem gry).
+
+
+--------------------------------------------------------------------------------
+3. JAK WRÓCIĆ DO ORYGINALNEJ WERSJI GRY
+--------------------------------------------------------------------------------
+
+  Sposób A: Kliknij dwukrotnie plik PRZYWROC_ORYGINAL.bat w tym folderze.
+  Sposób B: Na Steamie kliknij grę prawym przyciskiem -> Właściwości ->
+            Zainstalowane pliki -> Sprawdź spójność plików gry.
+
+
+--------------------------------------------------------------------------------
+4. LINUX / STEAM DECK / MACOS
+--------------------------------------------------------------------------------
+
+Otwórz terminal w rozpakowanym folderze i wpisz:
+
+  python3 instaluj_spolszczenie.py
+
+Aby przywrócić oryginał:
+
+  python3 instaluj_spolszczenie.py --przywroc
+
+
+--------------------------------------------------------------------------------
+5. INFORMACJE PRAWNE
+--------------------------------------------------------------------------------
+
+To jest niekomercyjny projekt fanowski stworzony przez społeczność.
+Paczka nie zawiera żadnych plików oryginalnej gry ani możliwości uruchomienia
+gry bez jej posiadania.
+
+Vampire: The Masquerade oraz World of Darkness są znakami towarowymi
+Paradox Interactive AB. Gra Night Road została wydana przez Choice of Games LLC
+(autor: Kyle Marquis).

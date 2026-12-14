@@ -1,0 +1,1688 @@
+*comment Wygenerowano: skrypty/zmienne_pl.py — nie edytuj ręcznie (Etap 2 p. 3).
+*label gender
+*if gender = "male"
+	*set pl_gender 1
+*elseif gender = "female"
+	*set pl_gender 2
+*else
+	*set pl_gender 3
+*return
+*label prey
+*if prey = "musician"
+	*set prey_mian "musician"
+	*set prey_dop "musician"
+	*set prey_cel "musician"
+	*set prey_bier "musician"
+	*set prey_narz "musician"
+	*set prey_msc "musician"
+	*set prey_rodz 1
+*elseif prey = "health inspector"
+	*set prey_mian "health inspector"
+	*set prey_dop "health inspector"
+	*set prey_cel "health inspector"
+	*set prey_bier "health inspector"
+	*set prey_narz "health inspector"
+	*set prey_msc "health inspector"
+	*set prey_rodz 1
+*elseif prey = "techie"
+	*set prey_mian "techie"
+	*set prey_dop "techie"
+	*set prey_cel "techie"
+	*set prey_bier "techie"
+	*set prey_narz "techie"
+	*set prey_msc "techie"
+	*set prey_rodz 1
+*elseif prey = "artist"
+	*set prey_mian "artist"
+	*set prey_dop "artist"
+	*set prey_cel "artist"
+	*set prey_bier "artist"
+	*set prey_narz "artist"
+	*set prey_msc "artist"
+	*set prey_rodz 1
+*elseif prey = "homeless woman"
+	*set prey_mian "homeless woman"
+	*set prey_dop "homeless woman"
+	*set prey_cel "homeless woman"
+	*set prey_bier "homeless woman"
+	*set prey_narz "homeless woman"
+	*set prey_msc "homeless woman"
+	*set prey_rodz 1
+*elseif prey = "homeless man"
+	*set prey_mian "homeless man"
+	*set prey_dop "homeless man"
+	*set prey_cel "homeless man"
+	*set prey_bier "homeless man"
+	*set prey_narz "homeless man"
+	*set prey_msc "homeless man"
+	*set prey_rodz 1
+*elseif prey = "old woman"
+	*set prey_mian "old woman"
+	*set prey_dop "old woman"
+	*set prey_cel "old woman"
+	*set prey_bier "old woman"
+	*set prey_narz "old woman"
+	*set prey_msc "old woman"
+	*set prey_rodz 1
+*elseif prey = "old man"
+	*set prey_mian "old man"
+	*set prey_dop "old man"
+	*set prey_cel "old man"
+	*set prey_bier "old man"
+	*set prey_narz "old man"
+	*set prey_msc "old man"
+	*set prey_rodz 1
+*elseif prey = "young woman"
+	*set prey_mian "young woman"
+	*set prey_dop "young woman"
+	*set prey_cel "young woman"
+	*set prey_bier "young woman"
+	*set prey_narz "young woman"
+	*set prey_msc "young woman"
+	*set prey_rodz 1
+*elseif prey = "young man"
+	*set prey_mian "young man"
+	*set prey_dop "young man"
+	*set prey_cel "young man"
+	*set prey_bier "young man"
+	*set prey_narz "young man"
+	*set prey_msc "young man"
+	*set prey_rodz 1
+*elseif prey = "man"
+	*set prey_mian "man"
+	*set prey_dop "man"
+	*set prey_cel "man"
+	*set prey_bier "man"
+	*set prey_narz "man"
+	*set prey_msc "man"
+	*set prey_rodz 1
+*elseif prey = "woman"
+	*set prey_mian "woman"
+	*set prey_dop "woman"
+	*set prey_cel "woman"
+	*set prey_bier "woman"
+	*set prey_narz "woman"
+	*set prey_msc "woman"
+	*set prey_rodz 1
+*elseif prey = "metalhead"
+	*set prey_mian "metalhead"
+	*set prey_dop "metalhead"
+	*set prey_cel "metalhead"
+	*set prey_bier "metalhead"
+	*set prey_narz "metalhead"
+	*set prey_msc "metalhead"
+	*set prey_rodz 1
+*elseif prey = "reviewer"
+	*set prey_mian "reviewer"
+	*set prey_dop "reviewer"
+	*set prey_cel "reviewer"
+	*set prey_bier "reviewer"
+	*set prey_narz "reviewer"
+	*set prey_msc "reviewer"
+	*set prey_rodz 1
+*elseif prey = "lady"
+	*set prey_mian "lady"
+	*set prey_dop "lady"
+	*set prey_cel "lady"
+	*set prey_bier "lady"
+	*set prey_narz "lady"
+	*set prey_msc "lady"
+	*set prey_rodz 1
+*elseif prey = "bartender"
+	*set prey_mian "bartender"
+	*set prey_dop "bartender"
+	*set prey_cel "bartender"
+	*set prey_bier "bartender"
+	*set prey_narz "bartender"
+	*set prey_msc "bartender"
+	*set prey_rodz 1
+*elseif prey = "waitress"
+	*set prey_mian "waitress"
+	*set prey_dop "waitress"
+	*set prey_cel "waitress"
+	*set prey_bier "waitress"
+	*set prey_narz "waitress"
+	*set prey_msc "waitress"
+	*set prey_rodz 1
+*elseif prey = "streetwalker"
+	*set prey_mian "streetwalker"
+	*set prey_dop "streetwalker"
+	*set prey_cel "streetwalker"
+	*set prey_bier "streetwalker"
+	*set prey_narz "streetwalker"
+	*set prey_msc "streetwalker"
+	*set prey_rodz 1
+*elseif prey = "punk"
+	*set prey_mian "punk"
+	*set prey_dop "punk"
+	*set prey_cel "punk"
+	*set prey_bier "punk"
+	*set prey_narz "punk"
+	*set prey_msc "punk"
+	*set prey_rodz 1
+*elseif prey = "auctiongoer"
+	*set prey_mian "auctiongoer"
+	*set prey_dop "auctiongoer"
+	*set prey_cel "auctiongoer"
+	*set prey_bier "auctiongoer"
+	*set prey_narz "auctiongoer"
+	*set prey_msc "auctiongoer"
+	*set prey_rodz 1
+*else
+	*set prey_mian prey
+	*set prey_dop prey
+	*set prey_cel prey
+	*set prey_bier prey
+	*set prey_narz prey
+	*set prey_msc prey
+	*set prey_rodz 1
+*return
+*label prey_man_woman
+*if prey_man_woman = "man"
+	*set prey_man_woman_mian "man"
+	*set prey_man_woman_dop "man"
+	*set prey_man_woman_cel "man"
+	*set prey_man_woman_bier "man"
+	*set prey_man_woman_narz "man"
+	*set prey_man_woman_msc "man"
+	*set prey_man_woman_rodz 1
+*elseif prey_man_woman = "woman"
+	*set prey_man_woman_mian "woman"
+	*set prey_man_woman_dop "woman"
+	*set prey_man_woman_cel "woman"
+	*set prey_man_woman_bier "woman"
+	*set prey_man_woman_narz "woman"
+	*set prey_man_woman_msc "woman"
+	*set prey_man_woman_rodz 1
+*elseif prey_man_woman = "an old woman"
+	*set prey_man_woman_mian "an old woman"
+	*set prey_man_woman_dop "an old woman"
+	*set prey_man_woman_cel "an old woman"
+	*set prey_man_woman_bier "an old woman"
+	*set prey_man_woman_narz "an old woman"
+	*set prey_man_woman_msc "an old woman"
+	*set prey_man_woman_rodz 1
+*elseif prey_man_woman = "a young woman"
+	*set prey_man_woman_mian "a young woman"
+	*set prey_man_woman_dop "a young woman"
+	*set prey_man_woman_cel "a young woman"
+	*set prey_man_woman_bier "a young woman"
+	*set prey_man_woman_narz "a young woman"
+	*set prey_man_woman_msc "a young woman"
+	*set prey_man_woman_rodz 1
+*elseif prey_man_woman = "a young man"
+	*set prey_man_woman_mian "a young man"
+	*set prey_man_woman_dop "a young man"
+	*set prey_man_woman_cel "a young man"
+	*set prey_man_woman_bier "a young man"
+	*set prey_man_woman_narz "a young man"
+	*set prey_man_woman_msc "a young man"
+	*set prey_man_woman_rodz 1
+*elseif prey_man_woman = "an old man"
+	*set prey_man_woman_mian "an old man"
+	*set prey_man_woman_dop "an old man"
+	*set prey_man_woman_cel "an old man"
+	*set prey_man_woman_bier "an old man"
+	*set prey_man_woman_narz "an old man"
+	*set prey_man_woman_msc "an old man"
+	*set prey_man_woman_rodz 1
+*else
+	*set prey_man_woman_mian prey_man_woman
+	*set prey_man_woman_dop prey_man_woman
+	*set prey_man_woman_cel prey_man_woman
+	*set prey_man_woman_bier prey_man_woman
+	*set prey_man_woman_narz prey_man_woman
+	*set prey_man_woman_msc prey_man_woman
+	*set prey_man_woman_rodz 1
+*return
+*label car_type
+*if car_type = "SUV"
+	*set car_type_mian "SUV"
+	*set car_type_dop "SUV"
+	*set car_type_cel "SUV"
+	*set car_type_bier "SUV"
+	*set car_type_narz "SUV"
+	*set car_type_msc "SUV"
+	*set car_type_rodz 1
+*elseif car_type = "car"
+	*set car_type_mian "car"
+	*set car_type_dop "car"
+	*set car_type_cel "car"
+	*set car_type_bier "car"
+	*set car_type_narz "car"
+	*set car_type_msc "car"
+	*set car_type_rodz 1
+*elseif car_type = "crossover"
+	*set car_type_mian "crossover"
+	*set car_type_dop "crossover"
+	*set car_type_cel "crossover"
+	*set car_type_bier "crossover"
+	*set car_type_narz "crossover"
+	*set car_type_msc "crossover"
+	*set car_type_rodz 1
+*elseif car_type = "minivan"
+	*set car_type_mian "minivan"
+	*set car_type_dop "minivan"
+	*set car_type_cel "minivan"
+	*set car_type_bier "minivan"
+	*set car_type_narz "minivan"
+	*set car_type_msc "minivan"
+	*set car_type_rodz 1
+*elseif car_type = "truck"
+	*set car_type_mian "truck"
+	*set car_type_dop "truck"
+	*set car_type_cel "truck"
+	*set car_type_bier "truck"
+	*set car_type_narz "truck"
+	*set car_type_msc "truck"
+	*set car_type_rodz 1
+*else
+	*set car_type_mian car_type
+	*set car_type_dop car_type
+	*set car_type_cel car_type
+	*set car_type_bier car_type
+	*set car_type_narz car_type
+	*set car_type_msc car_type
+	*set car_type_rodz 1
+*return
+*label haven
+*if haven = "parking garage"
+	*set haven_mian "parking garage"
+	*set haven_dop "parking garage"
+	*set haven_bier "parking garage"
+	*set haven_narz "parking garage"
+	*set haven_msc "parking garage"
+	*set haven_rodz 1
+*elseif haven = "abandoned building"
+	*set haven_mian "abandoned building"
+	*set haven_dop "abandoned building"
+	*set haven_bier "abandoned building"
+	*set haven_narz "abandoned building"
+	*set haven_msc "abandoned building"
+	*set haven_rodz 1
+*elseif haven = "penthouse"
+	*set haven_mian "penthouse"
+	*set haven_dop "penthouse"
+	*set haven_bier "penthouse"
+	*set haven_narz "penthouse"
+	*set haven_msc "penthouse"
+	*set haven_rodz 1
+*elseif haven = "apartment"
+	*set haven_mian "apartment"
+	*set haven_dop "apartment"
+	*set haven_bier "apartment"
+	*set haven_narz "apartment"
+	*set haven_msc "apartment"
+	*set haven_rodz 1
+*elseif haven = "bungalow"
+	*set haven_mian "bungalow"
+	*set haven_dop "bungalow"
+	*set haven_bier "bungalow"
+	*set haven_narz "bungalow"
+	*set haven_msc "bungalow"
+	*set haven_rodz 1
+*elseif haven = "estate"
+	*set haven_mian "estate"
+	*set haven_dop "estate"
+	*set haven_bier "estate"
+	*set haven_narz "estate"
+	*set haven_msc "estate"
+	*set haven_rodz 1
+*else
+	*set haven_mian haven
+	*set haven_dop haven
+	*set haven_bier haven
+	*set haven_narz haven
+	*set haven_msc haven
+	*set haven_rodz 1
+*return
+*label coat
+*if coat = "coverall"
+	*set coat_mian "coverall"
+	*set coat_dop "coverall"
+	*set coat_bier "coverall"
+	*set coat_narz "coverall"
+	*set coat_msc "coverall"
+	*set coat_rodz 1
+*elseif coat = "leather jacket"
+	*set coat_mian "leather jacket"
+	*set coat_dop "leather jacket"
+	*set coat_bier "leather jacket"
+	*set coat_narz "leather jacket"
+	*set coat_msc "leather jacket"
+	*set coat_rodz 1
+*elseif coat = "shell jacket"
+	*set coat_mian "shell jacket"
+	*set coat_dop "shell jacket"
+	*set coat_bier "shell jacket"
+	*set coat_narz "shell jacket"
+	*set coat_msc "shell jacket"
+	*set coat_rodz 1
+*elseif coat = "pea coat"
+	*set coat_mian "pea coat"
+	*set coat_dop "pea coat"
+	*set coat_bier "pea coat"
+	*set coat_narz "pea coat"
+	*set coat_msc "pea coat"
+	*set coat_rodz 1
+*elseif coat = "silk screen jacket"
+	*set coat_mian "silk screen jacket"
+	*set coat_dop "silk screen jacket"
+	*set coat_bier "silk screen jacket"
+	*set coat_narz "silk screen jacket"
+	*set coat_msc "silk screen jacket"
+	*set coat_rodz 1
+*elseif coat = "frock coat"
+	*set coat_mian "frock coat"
+	*set coat_dop "frock coat"
+	*set coat_bier "frock coat"
+	*set coat_narz "frock coat"
+	*set coat_msc "frock coat"
+	*set coat_rodz 1
+*else
+	*set coat_mian coat
+	*set coat_dop coat
+	*set coat_bier coat
+	*set coat_narz coat
+	*set coat_msc coat
+	*set coat_rodz 1
+*return
+*label bag
+*if bag = "backpack"
+	*set bag_mian "backpack"
+	*set bag_dop "backpack"
+	*set bag_bier "backpack"
+	*set bag_narz "backpack"
+	*set bag_msc "backpack"
+	*set bag_rodz 1
+*elseif bag = "duffel bag"
+	*set bag_mian "duffel bag"
+	*set bag_dop "duffel bag"
+	*set bag_bier "duffel bag"
+	*set bag_narz "duffel bag"
+	*set bag_msc "duffel bag"
+	*set bag_rodz 1
+*elseif bag = "messenger bag"
+	*set bag_mian "messenger bag"
+	*set bag_dop "messenger bag"
+	*set bag_bier "messenger bag"
+	*set bag_narz "messenger bag"
+	*set bag_msc "messenger bag"
+	*set bag_rodz 1
+*elseif bag = "suitcase"
+	*set bag_mian "suitcase"
+	*set bag_dop "suitcase"
+	*set bag_bier "suitcase"
+	*set bag_narz "suitcase"
+	*set bag_msc "suitcase"
+	*set bag_rodz 1
+*elseif bag = "doctor bag"
+	*set bag_mian "doctor bag"
+	*set bag_dop "doctor bag"
+	*set bag_bier "doctor bag"
+	*set bag_narz "doctor bag"
+	*set bag_msc "doctor bag"
+	*set bag_rodz 1
+*elseif bag = "scratched-up satchel"
+	*set bag_mian "scratched-up satchel"
+	*set bag_dop "scratched-up satchel"
+	*set bag_bier "scratched-up satchel"
+	*set bag_narz "scratched-up satchel"
+	*set bag_msc "scratched-up satchel"
+	*set bag_rodz 1
+*else
+	*set bag_mian bag
+	*set bag_dop bag
+	*set bag_bier bag
+	*set bag_narz bag
+	*set bag_msc bag
+	*set bag_rodz 1
+*return
+*label outfit
+*if outfit = "coverall"
+	*set outfit_mian "coverall"
+	*set outfit_dop "coverall"
+	*set outfit_bier "coverall"
+	*set outfit_narz "coverall"
+	*set outfit_msc "coverall"
+	*set outfit_rodz 1
+*elseif outfit = "leather jacket"
+	*set outfit_mian "leather jacket"
+	*set outfit_dop "leather jacket"
+	*set outfit_bier "leather jacket"
+	*set outfit_narz "leather jacket"
+	*set outfit_msc "leather jacket"
+	*set outfit_rodz 1
+*elseif outfit = "streetwear"
+	*set outfit_mian "streetwear"
+	*set outfit_dop "streetwear"
+	*set outfit_bier "streetwear"
+	*set outfit_narz "streetwear"
+	*set outfit_msc "streetwear"
+	*set outfit_rodz 1
+*elseif outfit = "professional wardrobe"
+	*set outfit_mian "professional wardrobe"
+	*set outfit_dop "professional wardrobe"
+	*set outfit_bier "professional wardrobe"
+	*set outfit_narz "professional wardrobe"
+	*set outfit_msc "professional wardrobe"
+	*set outfit_rodz 1
+*elseif outfit = "courier's outfit"
+	*set outfit_mian "courier's outfit"
+	*set outfit_dop "courier's outfit"
+	*set outfit_bier "courier's outfit"
+	*set outfit_narz "courier's outfit"
+	*set outfit_msc "courier's outfit"
+	*set outfit_rodz 1
+*elseif outfit = "antiquated suit"
+	*set outfit_mian "antiquated suit"
+	*set outfit_dop "antiquated suit"
+	*set outfit_bier "antiquated suit"
+	*set outfit_narz "antiquated suit"
+	*set outfit_msc "antiquated suit"
+	*set outfit_rodz 1
+*elseif outfit = "old clothes"
+	*set outfit_mian "old clothes"
+	*set outfit_dop "old clothes"
+	*set outfit_bier "old clothes"
+	*set outfit_narz "old clothes"
+	*set outfit_msc "old clothes"
+	*set outfit_rodz 1
+*else
+	*set outfit_mian outfit
+	*set outfit_dop outfit
+	*set outfit_bier outfit
+	*set outfit_narz outfit
+	*set outfit_msc outfit
+	*set outfit_rodz 1
+*return
+*label hat
+*if hat = "old snapback"
+	*set hat_mian "old snapback"
+	*set hat_dop "old snapback"
+	*set hat_bier "old snapback"
+	*set hat_narz "old snapback"
+	*set hat_msc "old snapback"
+	*set hat_rodz 1
+*elseif hat = "Pennzoil hat"
+	*set hat_mian "Pennzoil hat"
+	*set hat_dop "Pennzoil hat"
+	*set hat_bier "Pennzoil hat"
+	*set hat_narz "Pennzoil hat"
+	*set hat_msc "Pennzoil hat"
+	*set hat_rodz 1
+*elseif hat = "leather biker hat"
+	*set hat_mian "leather biker hat"
+	*set hat_dop "leather biker hat"
+	*set hat_bier "leather biker hat"
+	*set hat_narz "leather biker hat"
+	*set hat_msc "leather biker hat"
+	*set hat_rodz 1
+*elseif hat = "no-logo snapback"
+	*set hat_mian "no-logo snapback"
+	*set hat_dop "no-logo snapback"
+	*set hat_bier "no-logo snapback"
+	*set hat_narz "no-logo snapback"
+	*set hat_msc "no-logo snapback"
+	*set hat_rodz 1
+*elseif hat = "driver's cap"
+	*set hat_mian "driver's cap"
+	*set hat_dop "driver's cap"
+	*set hat_bier "driver's cap"
+	*set hat_narz "driver's cap"
+	*set hat_msc "driver's cap"
+	*set hat_rodz 1
+*elseif hat = "neon snapback"
+	*set hat_mian "neon snapback"
+	*set hat_dop "neon snapback"
+	*set hat_bier "neon snapback"
+	*set hat_narz "neon snapback"
+	*set hat_msc "neon snapback"
+	*set hat_rodz 1
+*elseif hat = "broad-brimmed hat"
+	*set hat_mian "broad-brimmed hat"
+	*set hat_dop "broad-brimmed hat"
+	*set hat_bier "broad-brimmed hat"
+	*set hat_narz "broad-brimmed hat"
+	*set hat_msc "broad-brimmed hat"
+	*set hat_rodz 1
+*elseif hat = "black homburg"
+	*set hat_mian "black homburg"
+	*set hat_dop "black homburg"
+	*set hat_bier "black homburg"
+	*set hat_narz "black homburg"
+	*set hat_msc "black homburg"
+	*set hat_rodz 1
+*else
+	*set hat_mian hat
+	*set hat_dop hat
+	*set hat_bier hat
+	*set hat_narz hat
+	*set hat_msc hat
+	*set hat_rodz 1
+*return
+*label suit
+*if suit = "suit"
+	*set suit_mian "suit"
+	*set suit_dop "suit"
+	*set suit_bier "suit"
+	*set suit_narz "suit"
+	*set suit_msc "suit"
+	*set suit_rodz 1
+*elseif suit = "dress"
+	*set suit_mian "dress"
+	*set suit_dop "dress"
+	*set suit_bier "dress"
+	*set suit_narz "dress"
+	*set suit_msc "dress"
+	*set suit_rodz 1
+*else
+	*set suit_mian suit
+	*set suit_dop suit
+	*set suit_bier suit
+	*set suit_narz suit
+	*set suit_msc suit
+	*set suit_rodz 1
+*return
+*label miguel_death
+*if miguel_death = "St. Basil's"
+	*set miguel_death_mian "St. Basil's"
+	*set miguel_death_msc "St. Basil's"
+*elseif miguel_death = "Camp Scheffler"
+	*set miguel_death_mian "Camp Scheffler"
+	*set miguel_death_msc "Camp Scheffler"
+*elseif miguel_death = "Kiowa Xenogenetics"
+	*set miguel_death_mian "Kiowa Xenogenetics"
+	*set miguel_death_msc "Kiowa Xenogenetics"
+*else
+	*set miguel_death_mian miguel_death
+	*set miguel_death_msc miguel_death
+*return
+*label eagle
+*if eagle_wart = "famulus"
+	*set eagle_mian "famulus"
+	*set eagle_dop "famulus"
+	*set eagle_cel "famulus"
+	*set eagle_bier "famulus"
+	*set eagle_narz "famulus"
+	*set eagle_msc "famulus"
+	*set eagle_rodz 1
+*elseif eagle_wart = "eagle"
+	*set eagle_mian "eagle"
+	*set eagle_dop "eagle"
+	*set eagle_cel "eagle"
+	*set eagle_bier "eagle"
+	*set eagle_narz "eagle"
+	*set eagle_msc "eagle"
+	*set eagle_rodz 1
+*else
+	*set eagle_mian eagle_wart
+	*set eagle_dop eagle_wart
+	*set eagle_cel eagle_wart
+	*set eagle_bier eagle_wart
+	*set eagle_narz eagle_wart
+	*set eagle_msc eagle_wart
+	*set eagle_rodz 1
+*return
+*label clan
+*if clan = "Ventrue"
+	*set clan_mian "Ventrue"
+	*set clan_lm "Ventrue"
+*elseif clan = "Tremere"
+	*set clan_mian "Tremere"
+	*set clan_lm "Tremere"
+*elseif clan = "Toreador"
+	*set clan_mian "Toreador"
+	*set clan_lm "Toreador"
+*elseif clan = "Gangrel"
+	*set clan_mian "Gangrel"
+	*set clan_lm "Gangrel"
+*elseif clan = "Brujah"
+	*set clan_mian "Brujah"
+	*set clan_lm "Brujah"
+*elseif clan = "Banu Haqim"
+	*set clan_mian "Banu Haqim"
+	*set clan_lm "Banu Haqim"
+*elseif clan = "Hecata"
+	*set clan_mian "Hecata"
+	*set clan_lm "Hecata"
+*elseif clan = "Ravnos"
+	*set clan_mian "Ravnos"
+	*set clan_lm "Ravnos"
+*elseif clan = "Nosferatu"
+	*set clan_mian "Nosferatu"
+	*set clan_lm "Nosferatu"
+*elseif clan = "Lasombra"
+	*set clan_mian "Lasombra"
+	*set clan_lm "Lasombra"
+*elseif clan = "Ministry"
+	*set clan_mian "Ministry"
+	*set clan_lm "Ministry"
+*elseif clan = "Caitiff"
+	*set clan_mian "Caitiff"
+	*set clan_lm "Caitiff"
+*else
+	*set clan_mian clan
+	*set clan_lm clan
+*return
+*label restriction
+*if restriction = "older men"
+	*set restriction_mian "older men"
+	*set restriction_bier "older men"
+*elseif restriction = "older women"
+	*set restriction_mian "older women"
+	*set restriction_bier "older women"
+*elseif restriction = "younger men"
+	*set restriction_mian "younger men"
+	*set restriction_bier "younger men"
+*elseif restriction = "younger women"
+	*set restriction_mian "younger women"
+	*set restriction_bier "younger women"
+*else
+	*set restriction_mian restriction
+	*set restriction_bier restriction
+*return
+*label false_clan_slur
+*if false_clan_slur = "Lunatic"
+	*set false_clan_slur_mian "Lunatic"
+	*set false_clan_slur_wol "Lunatic"
+*elseif false_clan_slur = "Usurper"
+	*set false_clan_slur_mian "Usurper"
+	*set false_clan_slur_wol "Usurper"
+*elseif false_clan_slur = "Degenerate"
+	*set false_clan_slur_mian "Degenerate"
+	*set false_clan_slur_wol "Degenerate"
+*elseif false_clan_slur = "Rebel"
+	*set false_clan_slur_mian "Rebel"
+	*set false_clan_slur_wol "Rebel"
+*elseif false_clan_slur = "Sewer Rat"
+	*set false_clan_slur_mian "Sewer Rat"
+	*set false_clan_slur_wol "Sewer Rat"
+*elseif false_clan_slur = "Outlander"
+	*set false_clan_slur_mian "Outlander"
+	*set false_clan_slur_wol "Outlander"
+*elseif false_clan_slur = "Assamite"
+	*set false_clan_slur_mian "Assamite"
+	*set false_clan_slur_wol "Assamite"
+*elseif false_clan_slur = "Blue Blood"
+	*set false_clan_slur_mian "Blue Blood"
+	*set false_clan_slur_wol "Blue Blood"
+*elseif false_clan_slur = "Setite"
+	*set false_clan_slur_mian "Setite"
+	*set false_clan_slur_wol "Setite"
+*else
+	*set false_clan_slur_mian false_clan_slur
+	*set false_clan_slur_wol false_clan_slur
+*return
+*label clan_slur
+*if clan_slur = "Blue Blood"
+	*set clan_slur_mian "Blue Blood"
+	*set clan_slur_wol "Blue Blood"
+*elseif clan_slur = "Usurper"
+	*set clan_slur_mian "Usurper"
+	*set clan_slur_wol "Usurper"
+*elseif clan_slur = "Degenerate"
+	*set clan_slur_mian "Degenerate"
+	*set clan_slur_wol "Degenerate"
+*elseif clan_slur = "Outlander"
+	*set clan_slur_mian "Outlander"
+	*set clan_slur_wol "Outlander"
+*elseif clan_slur = "Rebel"
+	*set clan_slur_mian "Rebel"
+	*set clan_slur_wol "Rebel"
+*elseif clan_slur = "Assamite"
+	*set clan_slur_mian "Assamite"
+	*set clan_slur_wol "Assamite"
+*elseif clan_slur = "Graverobber"
+	*set clan_slur_mian "Graverobber"
+	*set clan_slur_wol "Graverobber"
+*elseif clan_slur = "Raven"
+	*set clan_slur_mian "Raven"
+	*set clan_slur_wol "Raven"
+*elseif clan_slur = "Sewer Rat"
+	*set clan_slur_mian "Sewer Rat"
+	*set clan_slur_wol "Sewer Rat"
+*elseif clan_slur = "Magister"
+	*set clan_slur_mian "Magister"
+	*set clan_slur_wol "Magister"
+*elseif clan_slur = "Setite"
+	*set clan_slur_mian "Setite"
+	*set clan_slur_wol "Setite"
+*elseif clan_slur = "Caitiff"
+	*set clan_slur_mian "Caitiff"
+	*set clan_slur_wol "Caitiff"
+*elseif clan_slur = "Beast"
+	*set clan_slur_mian "Beast"
+	*set clan_slur_wol "Beast"
+*elseif clan_slur = "Orlock"
+	*set clan_slur_mian "Orlock"
+	*set clan_slur_wol "Orlock"
+*else
+	*set clan_slur_mian clan_slur
+	*set clan_slur_wol clan_slur
+*return
+*label false_clan
+*if false_clan = "Malkavian"
+	*set false_clan_mian "Malkavian"
+	*set false_clan_dop "Malkavian"
+*elseif false_clan = "Tremere"
+	*set false_clan_mian "Tremere"
+	*set false_clan_dop "Tremere"
+*elseif false_clan = "Toreador"
+	*set false_clan_mian "Toreador"
+	*set false_clan_dop "Toreador"
+*elseif false_clan = "Brujah"
+	*set false_clan_mian "Brujah"
+	*set false_clan_dop "Brujah"
+*elseif false_clan = "Nosferatu"
+	*set false_clan_mian "Nosferatu"
+	*set false_clan_dop "Nosferatu"
+*elseif false_clan = "Gangrel"
+	*set false_clan_mian "Gangrel"
+	*set false_clan_dop "Gangrel"
+*elseif false_clan = "Banu Haqim"
+	*set false_clan_mian "Banu Haqim"
+	*set false_clan_dop "Banu Haqim"
+*elseif false_clan = "Ventrue"
+	*set false_clan_mian "Ventrue"
+	*set false_clan_dop "Ventrue"
+*elseif false_clan = "Minister"
+	*set false_clan_mian "Minister"
+	*set false_clan_dop "Minister"
+*else
+	*set false_clan_mian false_clan
+	*set false_clan_dop false_clan
+*return
+*label watch
+*if watch = "Timex"
+	*set watch_dop "Timex"
+	*set watch_bier "Timex"
+*elseif watch = "Casio"
+	*set watch_dop "Casio"
+	*set watch_bier "Casio"
+*elseif watch = "knockoff Panerai"
+	*set watch_dop "knockoff Panerai"
+	*set watch_bier "knockoff Panerai"
+*elseif watch = "Nixon watch"
+	*set watch_dop "Nixon watch"
+	*set watch_bier "Nixon watch"
+*elseif watch = "DW watch"
+	*set watch_dop "DW watch"
+	*set watch_bier "DW watch"
+*elseif watch = "knockoff Tissot"
+	*set watch_dop "knockoff Tissot"
+	*set watch_bier "knockoff Tissot"
+*elseif watch = "silver pocket watch"
+	*set watch_dop "silver pocket watch"
+	*set watch_bier "silver pocket watch"
+*elseif watch = "broken watch"
+	*set watch_dop "broken watch"
+	*set watch_bier "broken watch"
+*else
+	*set watch_dop watch
+	*set watch_bier watch
+*return
+*label ghoul
+*if ghoul = "Elena"
+	*set ghoul_mian "Elena"
+	*set ghoul_dop "Elena"
+	*set ghoul_cel "Elena"
+	*set ghoul_bier "Elena"
+	*set ghoul_narz "Elena"
+	*set ghoul_msc "Elena"
+	*set ghoul_rodz 1
+*elseif ghoul = "Vani"
+	*set ghoul_mian "Vani"
+	*set ghoul_dop "Vani"
+	*set ghoul_cel "Vani"
+	*set ghoul_bier "Vani"
+	*set ghoul_narz "Vani"
+	*set ghoul_msc "Vani"
+	*set ghoul_rodz 1
+*elseif ghoul = "Raúl"
+	*set ghoul_mian "Raúl"
+	*set ghoul_dop "Raúl"
+	*set ghoul_cel "Raúl"
+	*set ghoul_bier "Raúl"
+	*set ghoul_narz "Raúl"
+	*set ghoul_msc "Raúl"
+	*set ghoul_rodz 1
+*else
+	*set ghoul_mian ghoul
+	*set ghoul_dop ghoul
+	*set ghoul_cel ghoul
+	*set ghoul_bier ghoul
+	*set ghoul_narz ghoul
+	*set ghoul_msc ghoul
+	*set ghoul_rodz 1
+*return
+*label ghoul_car_short
+*if ghoul_car_short = "Datsun"
+	*set ghoul_car_short_mian "Datsun"
+	*set ghoul_car_short_dop "Datsun"
+	*set ghoul_car_short_bier "Datsun"
+	*set ghoul_car_short_narz "Datsun"
+	*set ghoul_car_short_msc "Datsun"
+*elseif ghoul_car_short = "Fiat"
+	*set ghoul_car_short_mian "Fiat"
+	*set ghoul_car_short_dop "Fiat"
+	*set ghoul_car_short_bier "Fiat"
+	*set ghoul_car_short_narz "Fiat"
+	*set ghoul_car_short_msc "Fiat"
+*elseif ghoul_car_short = "Impala"
+	*set ghoul_car_short_mian "Impala"
+	*set ghoul_car_short_dop "Impala"
+	*set ghoul_car_short_bier "Impala"
+	*set ghoul_car_short_narz "Impala"
+	*set ghoul_car_short_msc "Impala"
+*else
+	*set ghoul_car_short_mian ghoul_car_short
+	*set ghoul_car_short_dop ghoul_car_short
+	*set ghoul_car_short_bier ghoul_car_short
+	*set ghoul_car_short_narz ghoul_car_short
+	*set ghoul_car_short_msc ghoul_car_short
+*return
+*label ghoul_house
+*if ghoul_house = "Covenant Pawn Shop"
+	*set ghoul_house_mian "Covenant Pawn Shop"
+	*set ghoul_house_dop "Covenant Pawn Shop"
+	*set ghoul_house_bier "Covenant Pawn Shop"
+	*set ghoul_house_msc "Covenant Pawn Shop"
+*elseif ghoul_house = "Vani's lab"
+	*set ghoul_house_mian "Vani's lab"
+	*set ghoul_house_dop "Vani's lab"
+	*set ghoul_house_bier "Vani's lab"
+	*set ghoul_house_msc "Vani's lab"
+*elseif ghoul_house = "Raúl's apartment"
+	*set ghoul_house_mian "Raúl's apartment"
+	*set ghoul_house_dop "Raúl's apartment"
+	*set ghoul_house_bier "Raúl's apartment"
+	*set ghoul_house_msc "Raúl's apartment"
+*else
+	*set ghoul_house_mian ghoul_house
+	*set ghoul_house_dop ghoul_house
+	*set ghoul_house_bier ghoul_house
+	*set ghoul_house_msc ghoul_house
+*return
+*label state
+*if state_wart = "Texas"
+	*set state_mian "Texas"
+	*set state_msc "Texas"
+*elseif state_wart = "Utah"
+	*set state_mian "Utah"
+	*set state_msc "Utah"
+*elseif state_wart = "California"
+	*set state_mian "California"
+	*set state_msc "California"
+*else
+	*set state_mian state_wart
+	*set state_msc state_wart
+*return
+*label random_feeding_desc
+*if random_feeding_desc_wart = "Alexander provides you with a South American immigrant who is desperate for money and papers."
+	*set random_feeding_desc_mian "Alexander provides you with a South American immigrant who is desperate for money and papers."
+*elseif random_feeding_desc_wart = "Alexander provides you with a graphic artist who has grown addicted to the Kiss."
+	*set random_feeding_desc_mian "Alexander provides you with a graphic artist who has grown addicted to the Kiss."
+*elseif random_feeding_desc_wart = "Alexander provides you with a homeless man who has discovered that people with a \"vampire kink\" pay better than plasma donation centers."
+	*set random_feeding_desc_mian "Alexander provides you with a homeless man who has discovered that people with a \"vampire kink\" pay better than plasma donation centers."
+*elseif random_feeding_desc_wart = "Alexander provides you with a young woman who discovered her parents brought her here illegally when she tried to apply for college, and is now trying to raise money any way she can."
+	*set random_feeding_desc_mian "Alexander provides you with a young woman who discovered her parents brought her here illegally when she tried to apply for college, and is now trying to raise money any way she can."
+*elseif random_feeding_desc_wart = "Alexander provides you with an old ghoul whose original regnant suffered final death. A vampire in Lettow's court keeps him alive with her vitae in exchange for regular blood donations."
+	*set random_feeding_desc_mian "Alexander provides you with an old ghoul whose original regnant suffered final death. A vampire in Lettow's court keeps him alive with her vitae in exchange for regular blood donations."
+*elseif random_feeding_desc_wart = "Alexander provides you with blood he diverted from a trauma center nearby."
+	*set random_feeding_desc_mian "Alexander provides you with blood he diverted from a trauma center nearby."
+*elseif random_feeding_desc_wart = "Alexander provides you with blood he diverted from a research institute that's trying to cure sickle cell anemia."
+	*set random_feeding_desc_mian "Alexander provides you with blood he diverted from a research institute that's trying to cure sickle cell anemia."
+*elseif random_feeding_desc_wart = "Alexander provides you with blood he diverted from a nursing home that set it aside for falls and other emergencies."
+	*set random_feeding_desc_mian "Alexander provides you with blood he diverted from a nursing home that set it aside for falls and other emergencies."
+*elseif random_feeding_desc_wart = "Alexander provides you with blood he diverted from the pediatric wing of St. Joseph's Hospital here in Tucson."
+	*set random_feeding_desc_mian "Alexander provides you with blood he diverted from the pediatric wing of St. Joseph's Hospital here in Tucson."
+*elseif random_feeding_desc_wart = "Alexander provides you with blood he diverted from a free clinic that treats immigrants and refugees."
+	*set random_feeding_desc_mian "Alexander provides you with blood he diverted from a free clinic that treats immigrants and refugees."
+*else
+	*set random_feeding_desc_mian random_feeding_desc_wart
+*return
+*label ask_for_chimerstry
+*if ask_for_chimerstry_wart = "Teach me Chimerstry, the Ravnos art of phantasms"
+	*set ask_for_chimerstry_mian "Teach me Chimerstry, the Ravnos art of phantasms"
+*elseif ask_for_chimerstry_wart = "Teach me the arts of supernatural manipulation, so I can eventually master Chimerstry"
+	*set ask_for_chimerstry_mian "Teach me the arts of supernatural manipulation, so I can eventually master Chimerstry"
+*elseif ask_for_chimerstry_wart = "Teach me the invisibility arts, so I can eventually master Chimerstry"
+	*set ask_for_chimerstry_mian "Teach me the invisibility arts, so I can eventually master Chimerstry"
+*elseif ask_for_chimerstry_wart = "Teach me the vampire arts of manipulation and invisibility, so I can eventually master Chimerstry"
+	*set ask_for_chimerstry_mian "Teach me the vampire arts of manipulation and invisibility, so I can eventually master Chimerstry"
+*elseif ask_for_chimerstry_wart = "Teach me the vampire art of invisibility and unlock my gift for supernatural manipulation, so I can eventually master Chimerstry"
+	*set ask_for_chimerstry_mian "Teach me the vampire art of invisibility and unlock my gift for supernatural manipulation, so I can eventually master Chimerstry"
+*elseif ask_for_chimerstry_wart = "Teach me the vampire art of supernatural manipulation and unlock my gift for invisibility, so I can eventually master Chimerstry"
+	*set ask_for_chimerstry_mian "Teach me the vampire art of supernatural manipulation and unlock my gift for invisibility, so I can eventually master Chimerstry"
+*elseif ask_for_chimerstry_wart = "Unlock for me the vampire arts of invisibility and supernatural manipulation, so I can eventually master Chimerstry"
+	*set ask_for_chimerstry_mian "Unlock for me the vampire arts of invisibility and supernatural manipulation, so I can eventually master Chimerstry"
+*else
+	*set ask_for_chimerstry_mian ask_for_chimerstry_wart
+*return
+*label first_next
+*if first_next = "Next"
+	*set first_next_mian "Next"
+*elseif first_next = "First"
+	*set first_next_mian "First"
+*else
+	*set first_next_mian first_next
+*return
+*label obob
+*if obob = "[Obfuscate]"
+	*set obob_mian "[Obfuscate]"
+*elseif obob = "[Oblivion]"
+	*set obob_mian "[Oblivion]"
+*else
+	*set obob_mian obob
+*return
+*label footwear
+*if footwear = "work boots"
+	*set footwear_mian "work boots"
+	*set footwear_dop "work boots"
+	*set footwear_bier "work boots"
+	*set footwear_narz "work boots"
+	*set footwear_msc "work boots"
+	*set footwear_rodz 1
+*elseif footwear = "engineer boots"
+	*set footwear_mian "engineer boots"
+	*set footwear_dop "engineer boots"
+	*set footwear_bier "engineer boots"
+	*set footwear_narz "engineer boots"
+	*set footwear_msc "engineer boots"
+	*set footwear_rodz 1
+*elseif footwear = "Adidas"
+	*set footwear_mian "Adidas"
+	*set footwear_dop "Adidas"
+	*set footwear_bier "Adidas"
+	*set footwear_narz "Adidas"
+	*set footwear_msc "Adidas"
+	*set footwear_rodz 1
+*elseif footwear = "chukka boots"
+	*set footwear_mian "chukka boots"
+	*set footwear_dop "chukka boots"
+	*set footwear_bier "chukka boots"
+	*set footwear_narz "chukka boots"
+	*set footwear_msc "chukka boots"
+	*set footwear_rodz 1
+*elseif footwear = "boots"
+	*set footwear_mian "boots"
+	*set footwear_dop "boots"
+	*set footwear_bier "boots"
+	*set footwear_narz "boots"
+	*set footwear_msc "boots"
+	*set footwear_rodz 1
+*elseif footwear = "trashed boots"
+	*set footwear_mian "trashed boots"
+	*set footwear_dop "trashed boots"
+	*set footwear_bier "trashed boots"
+	*set footwear_narz "trashed boots"
+	*set footwear_msc "trashed boots"
+	*set footwear_rodz 1
+*else
+	*set footwear_mian footwear
+	*set footwear_dop footwear
+	*set footwear_bier footwear
+	*set footwear_narz footwear
+	*set footwear_msc footwear
+	*set footwear_rodz 1
+*return
+*label sword
+*if sword = "wakizashi"
+	*set sword_mian "wakizashi"
+	*set sword_dop "wakizashi"
+	*set sword_bier "wakizashi"
+	*set sword_narz "wakizashi"
+	*set sword_msc "wakizashi"
+	*set sword_rodz 1
+*elseif sword = "machete"
+	*set sword_mian "machete"
+	*set sword_dop "machete"
+	*set sword_bier "machete"
+	*set sword_narz "machete"
+	*set sword_msc "machete"
+	*set sword_rodz 1
+*elseif sword = "cutlass"
+	*set sword_mian "cutlass"
+	*set sword_dop "cutlass"
+	*set sword_bier "cutlass"
+	*set sword_narz "cutlass"
+	*set sword_msc "cutlass"
+	*set sword_rodz 1
+*else
+	*set sword_mian sword
+	*set sword_dop sword
+	*set sword_bier sword
+	*set sword_narz sword
+	*set sword_msc sword
+	*set sword_rodz 1
+*return
+*label underling
+*if underling = "Nadia"
+	*set underling_mian "Nadia"
+	*set underling_dop "Nadia"
+	*set underling_cel "Nadia"
+	*set underling_bier "Nadia"
+	*set underling_narz "Nadia"
+	*set underling_msc "Nadia"
+	*set underling_rodz 1
+*elseif underling = "Kase"
+	*set underling_mian "Kase"
+	*set underling_dop "Kase"
+	*set underling_cel "Kase"
+	*set underling_bier "Kase"
+	*set underling_narz "Kase"
+	*set underling_msc "Kase"
+	*set underling_rodz 1
+*else
+	*set underling_mian underling
+	*set underling_dop underling
+	*set underling_cel underling
+	*set underling_bier underling
+	*set underling_narz underling
+	*set underling_msc underling
+	*set underling_rodz 1
+*return
+*label brian
+*if brian = "Brian"
+	*set brian_mian "Brian"
+	*set brian_dop "Brian"
+	*set brian_cel "Brian"
+	*set brian_bier "Brian"
+	*set brian_narz "Brian"
+	*set brian_msc "Brian"
+*elseif brian = "Lomeyo"
+	*set brian_mian "Lomeyo"
+	*set brian_dop "Lomeyo"
+	*set brian_cel "Lomeyo"
+	*set brian_bier "Lomeyo"
+	*set brian_narz "Lomeyo"
+	*set brian_msc "Lomeyo"
+*else
+	*set brian_mian brian
+	*set brian_dop brian
+	*set brian_cel brian
+	*set brian_bier brian
+	*set brian_narz brian
+	*set brian_msc brian
+*return
+*label protean_animal
+*if protean_animal_wart = "wolf"
+	*set protean_animal_mian "wolf"
+	*set protean_animal_bier "wolf"
+	*set protean_animal_narz "wolf"
+*elseif protean_animal_wart = "snake"
+	*set protean_animal_mian "snake"
+	*set protean_animal_bier "snake"
+	*set protean_animal_narz "snake"
+*else
+	*set protean_animal_mian protean_animal_wart
+	*set protean_animal_bier protean_animal_wart
+	*set protean_animal_narz protean_animal_wart
+*return
+*label wolf_boy_girl
+*if wolf_boy_girl = "wolf"
+	*set wolf_boy_girl_mian "wolf"
+*elseif wolf_boy_girl = "boy"
+	*set wolf_boy_girl_mian "boy"
+*elseif wolf_boy_girl = "girl"
+	*set wolf_boy_girl_mian "girl"
+*else
+	*set wolf_boy_girl_mian wolf_boy_girl
+*return
+*label passenger
+*if passenger_wart = "none"
+	*set passenger_mian "none"
+	*set passenger_dop "none"
+	*set passenger_cel "none"
+	*set passenger_bier "none"
+	*set passenger_narz "none"
+	*set passenger_msc "none"
+	*set passenger_rodz 1
+*elseif passenger_wart = "Raúl"
+	*set passenger_mian "Raúl"
+	*set passenger_dop "Raúl"
+	*set passenger_cel "Raúl"
+	*set passenger_bier "Raúl"
+	*set passenger_narz "Raúl"
+	*set passenger_msc "Raúl"
+	*set passenger_rodz 1
+*elseif passenger_wart = "Millicent"
+	*set passenger_mian "Millicent"
+	*set passenger_dop "Millicent"
+	*set passenger_cel "Millicent"
+	*set passenger_bier "Millicent"
+	*set passenger_narz "Millicent"
+	*set passenger_msc "Millicent"
+	*set passenger_rodz 1
+*elseif passenger_wart = "Nilay"
+	*set passenger_mian "Nilay"
+	*set passenger_dop "Nilay"
+	*set passenger_cel "Nilay"
+	*set passenger_bier "Nilay"
+	*set passenger_narz "Nilay"
+	*set passenger_msc "Nilay"
+	*set passenger_rodz 1
+*elseif passenger_wart = "Linda"
+	*set passenger_mian "Linda"
+	*set passenger_dop "Linda"
+	*set passenger_cel "Linda"
+	*set passenger_bier "Linda"
+	*set passenger_narz "Linda"
+	*set passenger_msc "Linda"
+	*set passenger_rodz 1
+*else
+	*set passenger_mian passenger_wart
+	*set passenger_dop passenger_wart
+	*set passenger_cel passenger_wart
+	*set passenger_bier passenger_wart
+	*set passenger_narz passenger_wart
+	*set passenger_msc passenger_wart
+	*set passenger_rodz 1
+*return
+*label ally_vehicle
+*if ally_vehicle_wart = "Julian's van"
+	*set ally_vehicle_mian "Julian's van"
+	*set ally_vehicle_dop "Julian's van"
+	*set ally_vehicle_bier "Julian's van"
+	*set ally_vehicle_narz "Julian's van"
+	*set ally_vehicle_rodz 1
+*elseif ally_vehicle_wart = "Olivecrona's Jeep"
+	*set ally_vehicle_mian "Olivecrona's Jeep"
+	*set ally_vehicle_dop "Olivecrona's Jeep"
+	*set ally_vehicle_bier "Olivecrona's Jeep"
+	*set ally_vehicle_narz "Olivecrona's Jeep"
+	*set ally_vehicle_rodz 1
+*else
+	*set ally_vehicle_mian ally_vehicle_wart
+	*set ally_vehicle_dop ally_vehicle_wart
+	*set ally_vehicle_bier ally_vehicle_wart
+	*set ally_vehicle_narz ally_vehicle_wart
+	*set ally_vehicle_rodz 1
+*return
+*label ally_vehicle_short
+*if ally_vehicle_short_wart = "van"
+	*set ally_vehicle_short_mian "van"
+	*set ally_vehicle_short_dop "van"
+	*set ally_vehicle_short_bier "van"
+	*set ally_vehicle_short_narz "van"
+	*set ally_vehicle_short_rodz 1
+*elseif ally_vehicle_short_wart = "Jeep"
+	*set ally_vehicle_short_mian "Jeep"
+	*set ally_vehicle_short_dop "Jeep"
+	*set ally_vehicle_short_bier "Jeep"
+	*set ally_vehicle_short_narz "Jeep"
+	*set ally_vehicle_short_rodz 1
+*else
+	*set ally_vehicle_short_mian ally_vehicle_short_wart
+	*set ally_vehicle_short_dop ally_vehicle_short_wart
+	*set ally_vehicle_short_bier ally_vehicle_short_wart
+	*set ally_vehicle_short_narz ally_vehicle_short_wart
+	*set ally_vehicle_short_rodz 1
+*return
+*label the_retainer
+*if the_retainer_wart = "the retainer"
+	*set the_retainer_mian "the retainer"
+	*set the_retainer_dop "the retainer"
+	*set the_retainer_cel "the retainer"
+	*set the_retainer_bier "the retainer"
+	*set the_retainer_rodz 1
+*elseif the_retainer_wart = "Nilay"
+	*set the_retainer_mian "Nilay"
+	*set the_retainer_dop "Nilay"
+	*set the_retainer_cel "Nilay"
+	*set the_retainer_bier "Nilay"
+	*set the_retainer_rodz 1
+*else
+	*set the_retainer_mian the_retainer_wart
+	*set the_retainer_dop the_retainer_wart
+	*set the_retainer_cel the_retainer_wart
+	*set the_retainer_bier the_retainer_wart
+	*set the_retainer_rodz 1
+*return
+*label spy_caught
+*if spy_caught = "caught"
+	*set spy_caught_mian "caught"
+*elseif spy_caught = "exposed"
+	*set spy_caught_mian "exposed"
+*elseif spy_caught = "looked for"
+	*set spy_caught_mian "looked for"
+*else
+	*set spy_caught_mian spy_caught
+*return
+*label airstrip_state
+*if airstrip_state = "Arizona"
+	*set airstrip_state_mian "Arizona"
+	*set airstrip_state_dop "Arizona"
+	*set airstrip_state_msc "Arizona"
+*elseif airstrip_state = "New Mexico"
+	*set airstrip_state_mian "New Mexico"
+	*set airstrip_state_dop "New Mexico"
+	*set airstrip_state_msc "New Mexico"
+*elseif airstrip_state = "Texas"
+	*set airstrip_state_mian "Texas"
+	*set airstrip_state_dop "Texas"
+	*set airstrip_state_msc "Texas"
+*elseif airstrip_state = "the middle of nowhere"
+	*set airstrip_state_mian "the middle of nowhere"
+	*set airstrip_state_dop "the middle of nowhere"
+	*set airstrip_state_msc "the middle of nowhere"
+*else
+	*set airstrip_state_mian airstrip_state
+	*set airstrip_state_dop airstrip_state
+	*set airstrip_state_msc airstrip_state
+*return
+*label improvised_weapon
+*if improvised_weapon_wart = "tire iron"
+	*set improvised_weapon_mian "tire iron"
+	*set improvised_weapon_dop "tire iron"
+	*set improvised_weapon_bier "tire iron"
+	*set improvised_weapon_narz "tire iron"
+*elseif improvised_weapon_wart = "chair leg"
+	*set improvised_weapon_mian "chair leg"
+	*set improvised_weapon_dop "chair leg"
+	*set improvised_weapon_bier "chair leg"
+	*set improvised_weapon_narz "chair leg"
+*elseif improvised_weapon_wart = "kitchen knife"
+	*set improvised_weapon_mian "kitchen knife"
+	*set improvised_weapon_dop "kitchen knife"
+	*set improvised_weapon_bier "kitchen knife"
+	*set improvised_weapon_narz "kitchen knife"
+*elseif improvised_weapon_wart = "sword"
+	*set improvised_weapon_mian "sword"
+	*set improvised_weapon_dop "sword"
+	*set improvised_weapon_bier "sword"
+	*set improvised_weapon_narz "sword"
+*else
+	*set improvised_weapon_mian improvised_weapon_wart
+	*set improvised_weapon_dop improvised_weapon_wart
+	*set improvised_weapon_bier improvised_weapon_wart
+	*set improvised_weapon_narz improvised_weapon_wart
+*return
+*label gas_room
+*if gas_room_wart = "ramp"
+	*set gas_room_mian "ramp"
+	*set gas_room_dop "ramp"
+*elseif gas_room_wart = "living room"
+	*set gas_room_mian "living room"
+	*set gas_room_dop "living room"
+*elseif gas_room_wart = "whole apartment"
+	*set gas_room_mian "whole apartment"
+	*set gas_room_dop "whole apartment"
+*elseif gas_room_wart = "whole penthouse"
+	*set gas_room_mian "whole penthouse"
+	*set gas_room_dop "whole penthouse"
+*elseif gas_room_wart = "great hall"
+	*set gas_room_mian "great hall"
+	*set gas_room_dop "great hall"
+*else
+	*set gas_room_mian gas_room_wart
+	*set gas_room_dop gas_room_wart
+*return
+*label building_1
+*if building_1_wart = "the church"
+	*set building_1_dop "the church"
+	*set building_1_narz "the church"
+*elseif building_1_wart = "an abandoned lot"
+	*set building_1_dop "an abandoned lot"
+	*set building_1_narz "an abandoned lot"
+*else
+	*set building_1_dop building_1_wart
+	*set building_1_narz building_1_wart
+*return
+*label building_2
+*if building_2_wart = "the other church"
+	*set building_2_dop "the other church"
+	*set building_2_narz "the other church"
+*elseif building_2_wart = "the gas station"
+	*set building_2_dop "the gas station"
+	*set building_2_narz "the gas station"
+*else
+	*set building_2_dop building_2_wart
+	*set building_2_narz building_2_wart
+*return
+*label cop_car
+*if cop_car_wart = "black-and-white Dodge Charger"
+	*set cop_car_mian "black-and-white Dodge Charger"
+	*set cop_car_dop "black-and-white Dodge Charger"
+	*set cop_car_bier "black-and-white Dodge Charger"
+	*set cop_car_narz "black-and-white Dodge Charger"
+	*set cop_car_msc "black-and-white Dodge Charger"
+*elseif cop_car_wart = "silver-and-black Chevy Tahoe"
+	*set cop_car_mian "silver-and-black Chevy Tahoe"
+	*set cop_car_dop "silver-and-black Chevy Tahoe"
+	*set cop_car_bier "silver-and-black Chevy Tahoe"
+	*set cop_car_narz "silver-and-black Chevy Tahoe"
+	*set cop_car_msc "silver-and-black Chevy Tahoe"
+*elseif cop_car_wart = "black Ford Interceptor"
+	*set cop_car_mian "black Ford Interceptor"
+	*set cop_car_dop "black Ford Interceptor"
+	*set cop_car_bier "black Ford Interceptor"
+	*set cop_car_narz "black Ford Interceptor"
+	*set cop_car_msc "black Ford Interceptor"
+*else
+	*set cop_car_mian cop_car_wart
+	*set cop_car_dop cop_car_wart
+	*set cop_car_bier cop_car_wart
+	*set cop_car_narz cop_car_wart
+	*set cop_car_msc cop_car_wart
+*return
+*label cop_car_short
+*if cop_car_short_wart = "Charger"
+	*set cop_car_short_mian "Charger"
+	*set cop_car_short_dop "Charger"
+	*set cop_car_short_bier "Charger"
+	*set cop_car_short_narz "Charger"
+	*set cop_car_short_msc "Charger"
+*elseif cop_car_short_wart = "Tahoe"
+	*set cop_car_short_mian "Tahoe"
+	*set cop_car_short_dop "Tahoe"
+	*set cop_car_short_bier "Tahoe"
+	*set cop_car_short_narz "Tahoe"
+	*set cop_car_short_msc "Tahoe"
+*elseif cop_car_short_wart = "Interceptor"
+	*set cop_car_short_mian "Interceptor"
+	*set cop_car_short_dop "Interceptor"
+	*set cop_car_short_bier "Interceptor"
+	*set cop_car_short_narz "Interceptor"
+	*set cop_car_short_msc "Interceptor"
+*else
+	*set cop_car_short_mian cop_car_short_wart
+	*set cop_car_short_dop cop_car_short_wart
+	*set cop_car_short_bier cop_car_short_wart
+	*set cop_car_short_narz cop_car_short_wart
+	*set cop_car_short_msc cop_car_short_wart
+*return
+*label enemy_car
+*if enemy_car_wart = "Fairlane"
+	*set enemy_car_mian "Fairlane"
+	*set enemy_car_dop "Fairlane"
+	*set enemy_car_cel "Fairlane"
+	*set enemy_car_bier "Fairlane"
+	*set enemy_car_narz "Fairlane"
+	*set enemy_car_msc "Fairlane"
+*elseif enemy_car_wart = "Cadillac"
+	*set enemy_car_mian "Cadillac"
+	*set enemy_car_dop "Cadillac"
+	*set enemy_car_cel "Cadillac"
+	*set enemy_car_bier "Cadillac"
+	*set enemy_car_narz "Cadillac"
+	*set enemy_car_msc "Cadillac"
+*else
+	*set enemy_car_mian enemy_car_wart
+	*set enemy_car_dop enemy_car_wart
+	*set enemy_car_cel enemy_car_wart
+	*set enemy_car_bier enemy_car_wart
+	*set enemy_car_narz enemy_car_wart
+	*set enemy_car_msc enemy_car_wart
+*return
+*label explorers_left
+*if explorers_left_wart = "Antonio and the others"
+	*set explorers_left_cel "Antonio and the others"
+*elseif explorers_left_wart = "Antonio"
+	*set explorers_left_cel "Antonio"
+*elseif explorers_left_wart = "Janet"
+	*set explorers_left_cel "Janet"
+*else
+	*set explorers_left_cel explorers_left_wart
+*return
+*label threat_weapon
+*if threat_weapon_wart = "sword"
+	*set threat_weapon_bier "sword"
+*elseif threat_weapon_wart = "pistol"
+	*set threat_weapon_bier "pistol"
+*elseif threat_weapon_wart = "fists"
+	*set threat_weapon_bier "fists"
+*else
+	*set threat_weapon_bier threat_weapon_wart
+*return
+*label remainder
+*if remainder_wart = "them"
+	*set remainder_bier "them"
+*elseif remainder_wart = "her"
+	*set remainder_bier "her"
+*elseif remainder_wart = "him"
+	*set remainder_bier "him"
+*else
+	*set remainder_bier remainder_wart
+*return
+*label survivors_they
+*if survivors_they_wart = "they"
+	*set survivors_they_mian "they"
+	*set survivors_they_rodz 1
+*elseif survivors_they_wart = "she"
+	*set survivors_they_mian "she"
+	*set survivors_they_rodz 1
+*elseif survivors_they_wart = "he"
+	*set survivors_they_mian "he"
+	*set survivors_they_rodz 1
+*else
+	*set survivors_they_mian survivors_they_wart
+	*set survivors_they_rodz 1
+*return
+*label survivors_them
+*if survivors_them_wart = "them"
+	*set survivors_them_bier "them"
+*elseif survivors_them_wart = "her"
+	*set survivors_them_bier "her"
+*elseif survivors_them_wart = "him"
+	*set survivors_them_bier "him"
+*else
+	*set survivors_them_bier survivors_them_wart
+*return
+*label obpres
+*if obpres = "[Presence]"
+	*set obpres_mian "[Presence]"
+*elseif obpres = "[Oblivion]"
+	*set obpres_mian "[Oblivion]"
+*else
+	*set obpres_mian obpres
+*return
+*label bidder
+*if bidder_wart = "Edouard"
+	*set bidder_mian "Edouard"
+	*set bidder_dop "Edouard"
+	*set bidder_cel "Edouard"
+	*set bidder_bier "Edouard"
+	*set bidder_narz "Edouard"
+	*set bidder_msc "Edouard"
+	*set bidder_rodz 1
+*elseif bidder_wart = "Raúl"
+	*set bidder_mian "Raúl"
+	*set bidder_dop "Raúl"
+	*set bidder_cel "Raúl"
+	*set bidder_bier "Raúl"
+	*set bidder_narz "Raúl"
+	*set bidder_msc "Raúl"
+	*set bidder_rodz 1
+*elseif bidder_wart = "Mr. Wright"
+	*set bidder_mian "Mr. Wright"
+	*set bidder_dop "Mr. Wright"
+	*set bidder_cel "Mr. Wright"
+	*set bidder_bier "Mr. Wright"
+	*set bidder_narz "Mr. Wright"
+	*set bidder_msc "Mr. Wright"
+	*set bidder_rodz 1
+*else
+	*set bidder_mian bidder_wart
+	*set bidder_dop bidder_wart
+	*set bidder_cel bidder_wart
+	*set bidder_bier bidder_wart
+	*set bidder_narz bidder_wart
+	*set bidder_msc bidder_wart
+	*set bidder_rodz 1
+*return
+*label minister
+*if minister_wart = "Edouard"
+	*set minister_mian "Edouard"
+	*set minister_dop "Edouard"
+	*set minister_cel "Edouard"
+	*set minister_bier "Edouard"
+	*set minister_narz "Edouard"
+	*set minister_msc "Edouard"
+	*set minister_rodz 1
+*elseif minister_wart = "Mr. Wright"
+	*set minister_mian "Mr. Wright"
+	*set minister_dop "Mr. Wright"
+	*set minister_cel "Mr. Wright"
+	*set minister_bier "Mr. Wright"
+	*set minister_narz "Mr. Wright"
+	*set minister_msc "Mr. Wright"
+	*set minister_rodz 1
+*else
+	*set minister_mian minister_wart
+	*set minister_dop minister_wart
+	*set minister_cel minister_wart
+	*set minister_bier minister_wart
+	*set minister_narz minister_wart
+	*set minister_msc minister_wart
+	*set minister_rodz 1
+*return
+*label auction_clothes
+*if auction_clothes_wart = "uniform"
+	*set auction_clothes_mian "uniform"
+	*set auction_clothes_dop "uniform"
+	*set auction_clothes_bier "uniform"
+	*set auction_clothes_narz "uniform"
+	*set auction_clothes_msc "uniform"
+	*set auction_clothes_rodz 1
+*elseif auction_clothes_wart = "blazer"
+	*set auction_clothes_mian "blazer"
+	*set auction_clothes_dop "blazer"
+	*set auction_clothes_bier "blazer"
+	*set auction_clothes_narz "blazer"
+	*set auction_clothes_msc "blazer"
+	*set auction_clothes_rodz 1
+*elseif auction_clothes_wart = "cocktail dress"
+	*set auction_clothes_mian "cocktail dress"
+	*set auction_clothes_dop "cocktail dress"
+	*set auction_clothes_bier "cocktail dress"
+	*set auction_clothes_narz "cocktail dress"
+	*set auction_clothes_msc "cocktail dress"
+	*set auction_clothes_rodz 1
+*elseif auction_clothes_wart = "pantsuit"
+	*set auction_clothes_mian "pantsuit"
+	*set auction_clothes_dop "pantsuit"
+	*set auction_clothes_bier "pantsuit"
+	*set auction_clothes_narz "pantsuit"
+	*set auction_clothes_msc "pantsuit"
+	*set auction_clothes_rodz 1
+*elseif auction_clothes_wart = "red gown"
+	*set auction_clothes_mian "red gown"
+	*set auction_clothes_dop "red gown"
+	*set auction_clothes_bier "red gown"
+	*set auction_clothes_narz "red gown"
+	*set auction_clothes_msc "red gown"
+	*set auction_clothes_rodz 1
+*elseif auction_clothes_wart = "black dress"
+	*set auction_clothes_mian "black dress"
+	*set auction_clothes_dop "black dress"
+	*set auction_clothes_bier "black dress"
+	*set auction_clothes_narz "black dress"
+	*set auction_clothes_msc "black dress"
+	*set auction_clothes_rodz 1
+*else
+	*set auction_clothes_mian auction_clothes_wart
+	*set auction_clothes_dop auction_clothes_wart
+	*set auction_clothes_bier auction_clothes_wart
+	*set auction_clothes_narz auction_clothes_wart
+	*set auction_clothes_msc auction_clothes_wart
+	*set auction_clothes_rodz 1
+*return
+*label hunter_desc
+*if hunter_desc_wart = "the hunter"
+	*set hunter_desc_mian "the hunter"
+	*set hunter_desc_dop "the hunter"
+	*set hunter_desc_cel "the hunter"
+	*set hunter_desc_bier "the hunter"
+	*set hunter_desc_narz "the hunter"
+	*set hunter_desc_msc "the hunter"
+*elseif hunter_desc_wart = "Z"
+	*set hunter_desc_mian "Z"
+	*set hunter_desc_dop "Z"
+	*set hunter_desc_cel "Z"
+	*set hunter_desc_bier "Z"
+	*set hunter_desc_narz "Z"
+	*set hunter_desc_msc "Z"
+*else
+	*set hunter_desc_mian hunter_desc_wart
+	*set hunter_desc_dop hunter_desc_wart
+	*set hunter_desc_cel hunter_desc_wart
+	*set hunter_desc_bier hunter_desc_wart
+	*set hunter_desc_narz hunter_desc_wart
+	*set hunter_desc_msc hunter_desc_wart
+*return
+*label hunter_weapon
+*if hunter_weapon_wart = "sawed-off shotgun"
+	*set hunter_weapon_mian "sawed-off shotgun"
+	*set hunter_weapon_dop "sawed-off shotgun"
+	*set hunter_weapon_bier "sawed-off shotgun"
+	*set hunter_weapon_narz "sawed-off shotgun"
+	*set hunter_weapon_msc "sawed-off shotgun"
+	*set hunter_weapon_rodz 1
+*elseif hunter_weapon_wart = "Magnum"
+	*set hunter_weapon_mian "Magnum"
+	*set hunter_weapon_dop "Magnum"
+	*set hunter_weapon_bier "Magnum"
+	*set hunter_weapon_narz "Magnum"
+	*set hunter_weapon_msc "Magnum"
+	*set hunter_weapon_rodz 1
+*elseif hunter_weapon_wart = "Remington 870"
+	*set hunter_weapon_mian "Remington 870"
+	*set hunter_weapon_dop "Remington 870"
+	*set hunter_weapon_bier "Remington 870"
+	*set hunter_weapon_narz "Remington 870"
+	*set hunter_weapon_msc "Remington 870"
+	*set hunter_weapon_rodz 1
+*elseif hunter_weapon_wart = "MP7"
+	*set hunter_weapon_mian "MP7"
+	*set hunter_weapon_dop "MP7"
+	*set hunter_weapon_bier "MP7"
+	*set hunter_weapon_narz "MP7"
+	*set hunter_weapon_msc "MP7"
+	*set hunter_weapon_rodz 1
+*elseif hunter_weapon_wart = "Jericho 941"
+	*set hunter_weapon_mian "Jericho 941"
+	*set hunter_weapon_dop "Jericho 941"
+	*set hunter_weapon_bier "Jericho 941"
+	*set hunter_weapon_narz "Jericho 941"
+	*set hunter_weapon_msc "Jericho 941"
+	*set hunter_weapon_rodz 1
+*else
+	*set hunter_weapon_mian hunter_weapon_wart
+	*set hunter_weapon_dop hunter_weapon_wart
+	*set hunter_weapon_bier hunter_weapon_wart
+	*set hunter_weapon_narz hunter_weapon_wart
+	*set hunter_weapon_msc hunter_weapon_wart
+	*set hunter_weapon_rodz 1
+*return
+*label ready_to_fight
+*if ready_to_fight_wart = "get ready to fight"
+	*set ready_to_fight_mian "get ready to fight"
+*elseif ready_to_fight_wart = "signal ${wolf} to get ready to fight"
+	*set ready_to_fight_mian "signal ${wolf} to get ready to fight"
+*elseif ready_to_fight_wart = "get ready to extend my fangs"
+	*set ready_to_fight_mian "get ready to extend my fangs"
+*elseif ready_to_fight_wart = "get ready to turn my nails into claws"
+	*set ready_to_fight_mian "get ready to turn my nails into claws"
+*elseif ready_to_fight_wart = "draw my sword"
+	*set ready_to_fight_mian "draw my sword"
+*elseif ready_to_fight_wart = "draw my pistol"
+	*set ready_to_fight_mian "draw my pistol"
+*else
+	*set ready_to_fight_mian ready_to_fight_wart
+*return
+*label a_ghoul_car
+*if a_ghoul_car = "a Datsun"
+	*set a_ghoul_car_mian "a Datsun"
+	*set a_ghoul_car_bier "a Datsun"
+*elseif a_ghoul_car = "a Fiat"
+	*set a_ghoul_car_mian "a Fiat"
+	*set a_ghoul_car_bier "a Fiat"
+*elseif a_ghoul_car = "an Impala"
+	*set a_ghoul_car_mian "an Impala"
+	*set a_ghoul_car_bier "an Impala"
+*else
+	*set a_ghoul_car_mian a_ghoul_car
+	*set a_ghoul_car_bier a_ghoul_car
+*return

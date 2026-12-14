@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.asar
+*.asar.*
+*.tmp
+*.log
+app_oryginal/
+app_pl/
+wydanie/
+.DS_Store
+Thumbs.db
