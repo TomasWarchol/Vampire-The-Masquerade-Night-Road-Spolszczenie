@@ -79,7 +79,18 @@ Aby przywrócić oryginał:
 
 
 --------------------------------------------------------------------------------
-5. INFORMACJE PRAWNE
+5. AKTUALIZACJE I STRONA PROJEKTU
+--------------------------------------------------------------------------------
+
+Strona projektu / aktualizacje:
+  https://github.com/TomasWarchol/Vampire-The-Masquerade-Road-Night-Spolszczenie
+
+Bezpośrednie pobranie najnowszej paczki ZIP:
+  https://github.com/TomasWarchol/Vampire-The-Masquerade-Road-Night-Spolszczenie/archive/refs/heads/main.zip
+
+
+--------------------------------------------------------------------------------
+6. INFORMACJE PRAWNE
 --------------------------------------------------------------------------------
 
 To jest niekomercyjny projekt fanowski stworzony przez społeczność.

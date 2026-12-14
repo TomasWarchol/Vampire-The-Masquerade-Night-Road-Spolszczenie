@@ -2,6 +2,8 @@
 
 Kompletne, nieoficjalne spolszczenie gry ***Vampire: The Masquerade — Night Road*** (gra podstawowa wraz z dodatkami DLC *Usurpers and Outcasts* oraz *Secrets and Shadows*).
 
+### 👉 [Pobierz spolszczenie (ZIP)](https://github.com/TomasWarchol/Vampire-The-Masquerade-Road-Night-Spolszczenie/archive/refs/heads/main.zip)
+
 > **Ważne:** Ta paczka zawiera **wyłącznie łatkę polonizującą** — nie ma w niej żadnych oryginalnych plików gry i nie pozwala uruchomić gry samodzielnie. Do działania wymaga legalnej kopii gry na Steamie.
 >
 > Po pobraniu paczki w środku znajdziesz też zwykły plik tekstowy **[INSTRUKCJA.txt](INSTRUKCJA.txt)**, który otworzysz w Notatniku.
@@ -12,7 +14,7 @@ Kompletne, nieoficjalne spolszczenie gry ***Vampire: The Masquerade — Night Ro
 
 Nie trzeba instalować żadnych programów, Pythona ani dodatkowych bibliotek.
 
-1. Kliknij zielony przycisk **Code → Download ZIP** u góry tej strony i rozpakuj archiwum w dowolne miejsce na dysku.
+1. **[Pobierz paczkę ze spolszczeniem (ZIP)](https://github.com/TomasWarchol/Vampire-The-Masquerade-Road-Night-Spolszczenie/archive/refs/heads/main.zip)** i rozpakuj archiwum w dowolne miejsce na dysku.
 2. Upewnij się, że gra jest **zamknięta**.
 3. Kliknij dwukrotnie plik **ZAINSTALUJ_SPOLSZCZENIE.bat**.
 4. Instalator sam znajdzie grę na Steamie, zrobi kopię zapasową oryginału i wgra spolszczenie. Po wszystkim uruchom grę normalnie przez Steam.
