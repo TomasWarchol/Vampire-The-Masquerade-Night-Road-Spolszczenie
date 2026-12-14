@@ -1,4 +1,4 @@
-# Vampire: The Masquerade — Night Road (Spolszczenie PL — v1.1)
+# Vampire: The Masquerade — Night Road (Spolszczenie PL — v1.2)
 
 Kompletne, nieoficjalne spolszczenie gry ***Vampire: The Masquerade — Night Road*** (gra podstawowa wraz z dodatkami DLC *Usurpers and Outcasts* oraz *Secrets and Shadows*).
 
@@ -32,6 +32,9 @@ Nie trzeba instalować żadnych programów, Pythona ani dodatkowych bibliotek.
 ---
 
 ## Historia zmian
+
+### v1.2
+- **Informacja o wersji w grze** — na ekranie `Menu → Ustawienia` dodano wyświetlanie aktualnej wersji spolszczenia (`v1.2`).
 
 ### v1.1
 - **Pełna odmiana marek i modeli pojazdów** — dodano wszystkie przypadki i rodzaj gramatyczny dla 48 aut gracza oraz 5 aut łowców (ponad 740 przeredagowanych kwestii bez nawiasowych skrótów).

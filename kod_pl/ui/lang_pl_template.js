@@ -3,6 +3,8 @@
   "use strict";
 
   var STORAGE_KEY = "nr_lang";
+  var NR_PL_VERSION = "1.2";
+  window.nrPlVersion = NR_PL_VERSION;
   var NR_PL_IMAGES = /*__NR_PL_IMAGES__*/[];
   var NR_PL_IMAGE_MAP = {};
   for (var idx = 0; idx < NR_PL_IMAGES.length; idx++) {
@@ -487,13 +489,16 @@
             list[i] = Object.assign({}, item, { name: PL_OPTIONS[item.name] });
           }
         }
-        var textEl = document.getElementById("text");
-        if (textEl) {
-          if (looksLikeSettings) {
-            textEl.innerHTML = "<p>Zmień ustawienia gry (język, wygląd, panele boczne, czcionkę, tło).</p>";
-          } else if (textEl.innerHTML === "Start over from the beginning?") {
-            textEl.innerHTML = "Zacząć grę od początku?";
-          }
+      }
+
+      var textEl = document.getElementById("text");
+      if (textEl) {
+        if (looksLikeSettings) {
+          textEl.innerHTML = (window.nrLang === "pl")
+            ? "<p>Zmień ustawienia gry (język, wygląd, panele boczne, czcionkę, tło).</p><p style=\"font-size:0.85em;opacity:0.75;margin-top:-0.4em;\">Wersja spolszczenia: <strong>v" + NR_PL_VERSION + "</strong></p>"
+            : "<p>Change the game's appearance.</p><p style=\"font-size:0.85em;opacity:0.75;margin-top:-0.4em;\">Polish localization: <strong>v" + NR_PL_VERSION + "</strong></p>";
+        } else if (window.nrLang === "pl" && textEl.innerHTML === "Start over from the beginning?") {
+          textEl.innerHTML = "Zacząć grę od początku?";
         }
       }
 
