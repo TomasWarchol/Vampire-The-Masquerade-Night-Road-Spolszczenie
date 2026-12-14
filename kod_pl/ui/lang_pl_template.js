@@ -98,7 +98,8 @@
     "Restart": "Zacznij od nowa",
     "Return to the Game": "Wróć do gry",
     "Try Again": "Spróbuj ponownie",
-    "Restore Purchases": "Przywróć zakupy"
+    "Restore Purchases": "Przywróć zakupy",
+    "Buy It Now": "Kup pełną wersję"
   };
 
   var PL_OPTIONS = {
@@ -192,6 +193,24 @@
         achBtn.innerHTML = "Wróć do gry";
       } else if (achBtn.innerHTML === "Achievements") {
         achBtn.innerHTML = "Osiągnięcia";
+      }
+    }
+    var bugBtn = document.getElementById("bugButton");
+    if (bugBtn && bugBtn.innerHTML === "Report Bug") {
+      bugBtn.innerHTML = "Zgłoś błąd";
+    }
+    var btns = document.querySelectorAll("button");
+    for (var b = 0; b < btns.length; b++) {
+      var bt = (btns[b].textContent || "").trim();
+      if (PL_BUTTONS[bt]) btns[b].textContent = PL_BUTTONS[bt];
+    }
+    var ps = document.querySelectorAll("#text p, #main p");
+    for (var pi = 0; pi < ps.length; pi++) {
+      var pHtml = ps[pi].innerHTML || "";
+      if (pHtml.indexOf("already purchased") !== -1 && pHtml.indexOf("restore purchases") !== -1) {
+        ps[pi].innerHTML = pHtml
+          .replace(/If you've already purchased,\s*click here to\s*/i, "Jeśli już kupiłeś grę, kliknij tutaj, aby ")
+          .replace(/>restore purchases</i, ">przywrócić zakupy<");
       }
     }
   }

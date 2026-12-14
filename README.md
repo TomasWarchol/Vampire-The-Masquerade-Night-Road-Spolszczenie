@@ -1,4 +1,4 @@
-# Vampire: The Masquerade — Night Road (Spolszczenie PL)
+# Vampire: The Masquerade — Night Road (Spolszczenie PL — v1.1)
 
 Kompletne, nieoficjalne spolszczenie gry ***Vampire: The Masquerade — Night Road*** (gra podstawowa wraz z dodatkami DLC *Usurpers and Outcasts* oraz *Secrets and Shadows*).
 
@@ -23,11 +23,20 @@ Nie trzeba instalować żadnych programów, Pythona ani dodatkowych bibliotek.
 
 ## Co daje spolszczenie
 
-- **100% gry i obu DLC po polsku** — ponad 28 700 zredagowanych kwestii i opisów z oficjalną polską terminologią *Wampira: Maskarady V5* oraz poprawną polską odmianą imion, klanów, pojazdów i broni.
+- **100% gry i obu DLC po polsku** — ponad 29 000 zredagowanych kwestii i opisów z oficjalną polską terminologią *Wampira: Maskarady V5* oraz poprawną polską odmianą imion, klanów, pojazdów i broni.
 - **Przełącznik języka w locie** — w `Menu → Ustawienia` możesz przełączać się między polskim i angielskim w trakcie rozgrywki.
 - **Nowy, opcjonalny widok „Nocna Trasa (V5)”** — tryb ciemny i jasny zaprojektowany do wygodnego czytania oraz 6 opcji wyróżniania dialogów.
 - **Opcjonalne panele boczne V5** — boczne karty ze stanem wampira, zasobami, relacjami, przekonaniami, atrybutami, umiejętnościami i dyscyplinami (działają w każdym trybie tła).
 - **Polskie nagłówki graficzne i osiągnięcia** — 31 ostrych nagłówków rozdziałów i sekcji w wysokiej rozdzielczości oraz pełne tłumaczenie 30 osiągnięć i menu gry.
+
+---
+
+## Historia zmian
+
+### v1.1
+- **Pełna odmiana marek i modeli pojazdów** — dodano wszystkie przypadki i rodzaj gramatyczny dla 48 aut gracza oraz 5 aut łowców (ponad 740 przeredagowanych kwestii bez nawiasowych skrótów).
+- **Poprawki płci, stylu, interfejsu i szwów silnika** — ujednolicono pauzy dialogowe, poprawiono wycieki form rodzajowych, zlikwidowano sklejania linii i braki wielkich liter wykryte w 1 000 przebiegach testowych oraz uzupełniono komunikaty UI.
+- **Pełna weryfikacja jakości** — 29 037 / 29 037 rekordów zatwierdzonych, 0 błędów walidatora i leksykonu.
 
 ---
 

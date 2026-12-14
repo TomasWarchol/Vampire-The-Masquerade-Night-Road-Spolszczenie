@@ -50,6 +50,18 @@
         "sufiks": "\""
       },
       {
+        "klucz": "L01773",
+        "linia": 1773,
+        "prefiks": "*temp dodge_trait \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "L01775",
+        "linia": 1775,
+        "prefiks": "\t*set dodge_trait \"",
+        "sufiks": "\""
+      },
+      {
         "klucz": "L02839",
         "linia": 2839,
         "prefiks": "*temp loop_helper \"",
@@ -4743,8 +4755,404 @@
     "plik": "zmienne_pl.txt",
     "katalog": "kod_pl/scenes",
     "bom": false,
-    "liczba_linii": 1688,
+    "liczba_linii": 2084,
     "linie_eol": [
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
+      "\n",
       "\n",
       "\n",
       "\n",
@@ -12578,6 +12986,1914 @@
         "linia": 1684,
         "prefiks": "\t*set a_ghoul_car_bier \"",
         "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.fisker.mian",
+        "linia": 1691,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.fisker.dop",
+        "linia": 1692,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.fisker.bier",
+        "linia": 1693,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.fisker.narz",
+        "linia": 1694,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.fisker.msc",
+        "linia": 1695,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.fisker.rodz",
+        "linia": 1696,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.datsun.mian",
+        "linia": 1698,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.datsun.dop",
+        "linia": 1699,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.datsun.bier",
+        "linia": 1700,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.datsun.narz",
+        "linia": 1701,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.datsun.msc",
+        "linia": 1702,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.datsun.rodz",
+        "linia": 1703,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.impala.mian",
+        "linia": 1705,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.impala.dop",
+        "linia": 1706,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.impala.bier",
+        "linia": 1707,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.impala.narz",
+        "linia": 1708,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.impala.msc",
+        "linia": 1709,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.impala.rodz",
+        "linia": 1710,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.fiat.mian",
+        "linia": 1712,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.fiat.dop",
+        "linia": 1713,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.fiat.bier",
+        "linia": 1714,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.fiat.narz",
+        "linia": 1715,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.fiat.msc",
+        "linia": 1716,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.fiat.rodz",
+        "linia": 1717,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.honda.mian",
+        "linia": 1719,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.honda.dop",
+        "linia": 1720,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.honda.bier",
+        "linia": 1721,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.honda.narz",
+        "linia": 1722,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.honda.msc",
+        "linia": 1723,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.honda.rodz",
+        "linia": 1724,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.syrena.mian",
+        "linia": 1726,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.syrena.dop",
+        "linia": 1727,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.syrena.bier",
+        "linia": 1728,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.syrena.narz",
+        "linia": 1729,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.syrena.msc",
+        "linia": 1730,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.syrena.rodz",
+        "linia": 1731,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.mercedes.mian",
+        "linia": 1733,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.mercedes.dop",
+        "linia": 1734,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.mercedes.bier",
+        "linia": 1735,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.mercedes.narz",
+        "linia": 1736,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.mercedes.msc",
+        "linia": 1737,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.mercedes.rodz",
+        "linia": 1738,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.hyundai.mian",
+        "linia": 1740,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.hyundai.dop",
+        "linia": 1741,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.hyundai.bier",
+        "linia": 1742,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.hyundai.narz",
+        "linia": 1743,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.hyundai.msc",
+        "linia": 1744,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.hyundai.rodz",
+        "linia": 1745,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.nissan.mian",
+        "linia": 1747,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.nissan.dop",
+        "linia": 1748,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.nissan.bier",
+        "linia": 1749,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.nissan.narz",
+        "linia": 1750,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.nissan.msc",
+        "linia": 1751,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.nissan.rodz",
+        "linia": 1752,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.nova.mian",
+        "linia": 1754,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.nova.dop",
+        "linia": 1755,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.nova.bier",
+        "linia": 1756,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.nova.narz",
+        "linia": 1757,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.nova.msc",
+        "linia": 1758,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.nova.rodz",
+        "linia": 1759,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.camaro.mian",
+        "linia": 1761,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.camaro.dop",
+        "linia": 1762,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.camaro.bier",
+        "linia": 1763,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.camaro.narz",
+        "linia": 1764,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.camaro.msc",
+        "linia": 1765,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.camaro.rodz",
+        "linia": 1766,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.hispano_suiza.mian",
+        "linia": 1768,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.hispano_suiza.dop",
+        "linia": 1769,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.hispano_suiza.bier",
+        "linia": 1770,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.hispano_suiza.narz",
+        "linia": 1771,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.hispano_suiza.msc",
+        "linia": 1772,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.hispano_suiza.rodz",
+        "linia": 1773,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.tracker.mian",
+        "linia": 1775,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.tracker.dop",
+        "linia": 1776,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.tracker.bier",
+        "linia": 1777,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.tracker.narz",
+        "linia": 1778,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.tracker.msc",
+        "linia": 1779,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.tracker.rodz",
+        "linia": 1780,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.lexus.mian",
+        "linia": 1782,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.lexus.dop",
+        "linia": 1783,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.lexus.bier",
+        "linia": 1784,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.lexus.narz",
+        "linia": 1785,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.lexus.msc",
+        "linia": 1786,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.lexus.rodz",
+        "linia": 1787,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.kia.mian",
+        "linia": 1789,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.kia.dop",
+        "linia": 1790,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.kia.bier",
+        "linia": 1791,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.kia.narz",
+        "linia": 1792,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.kia.msc",
+        "linia": 1793,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.kia.rodz",
+        "linia": 1794,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.mitsubishi.mian",
+        "linia": 1796,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.mitsubishi.dop",
+        "linia": 1797,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.mitsubishi.bier",
+        "linia": 1798,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.mitsubishi.narz",
+        "linia": 1799,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.mitsubishi.msc",
+        "linia": 1800,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.mitsubishi.rodz",
+        "linia": 1801,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.bmw.mian",
+        "linia": 1803,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.bmw.dop",
+        "linia": 1804,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.bmw.bier",
+        "linia": 1805,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.bmw.narz",
+        "linia": 1806,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.bmw.msc",
+        "linia": 1807,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.bmw.rodz",
+        "linia": 1808,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.jaguar.mian",
+        "linia": 1810,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.jaguar.dop",
+        "linia": 1811,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.jaguar.bier",
+        "linia": 1812,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.jaguar.narz",
+        "linia": 1813,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.jaguar.msc",
+        "linia": 1814,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.jaguar.rodz",
+        "linia": 1815,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.ae86.mian",
+        "linia": 1817,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.ae86.dop",
+        "linia": 1818,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.ae86.bier",
+        "linia": 1819,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.ae86.narz",
+        "linia": 1820,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.ae86.msc",
+        "linia": 1821,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.ae86.rodz",
+        "linia": 1822,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.lotus.mian",
+        "linia": 1824,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.lotus.dop",
+        "linia": 1825,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.lotus.bier",
+        "linia": 1826,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.lotus.narz",
+        "linia": 1827,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.lotus.msc",
+        "linia": 1828,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.lotus.rodz",
+        "linia": 1829,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.chrysler.mian",
+        "linia": 1831,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.chrysler.dop",
+        "linia": 1832,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.chrysler.bier",
+        "linia": 1833,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.chrysler.narz",
+        "linia": 1834,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.chrysler.msc",
+        "linia": 1835,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.chrysler.rodz",
+        "linia": 1836,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.dodge.mian",
+        "linia": 1838,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.dodge.dop",
+        "linia": 1839,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.dodge.bier",
+        "linia": 1840,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.dodge.narz",
+        "linia": 1841,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.dodge.msc",
+        "linia": 1842,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.dodge.rodz",
+        "linia": 1843,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.mustang.mian",
+        "linia": 1845,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.mustang.dop",
+        "linia": 1846,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.mustang.bier",
+        "linia": 1847,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.mustang.narz",
+        "linia": 1848,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.mustang.msc",
+        "linia": 1849,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.mustang.rodz",
+        "linia": 1850,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.porsche.mian",
+        "linia": 1852,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.porsche.dop",
+        "linia": 1853,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.porsche.bier",
+        "linia": 1854,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.porsche.narz",
+        "linia": 1855,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.porsche.msc",
+        "linia": 1856,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.porsche.rodz",
+        "linia": 1857,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.rx_7.mian",
+        "linia": 1859,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.rx_7.dop",
+        "linia": 1860,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.rx_7.bier",
+        "linia": 1861,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.rx_7.narz",
+        "linia": 1862,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.rx_7.msc",
+        "linia": 1863,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.rx_7.rodz",
+        "linia": 1864,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.saab.mian",
+        "linia": 1866,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.saab.dop",
+        "linia": 1867,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.saab.bier",
+        "linia": 1868,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.saab.narz",
+        "linia": 1869,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.saab.msc",
+        "linia": 1870,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.saab.rodz",
+        "linia": 1871,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.integra.mian",
+        "linia": 1873,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.integra.dop",
+        "linia": 1874,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.integra.bier",
+        "linia": 1875,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.integra.narz",
+        "linia": 1876,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.integra.msc",
+        "linia": 1877,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.integra.rodz",
+        "linia": 1878,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.tacoma.mian",
+        "linia": 1880,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.tacoma.dop",
+        "linia": 1881,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.tacoma.bier",
+        "linia": 1882,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.tacoma.narz",
+        "linia": 1883,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.tacoma.msc",
+        "linia": 1884,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.tacoma.rodz",
+        "linia": 1885,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.supra.mian",
+        "linia": 1887,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.supra.dop",
+        "linia": 1888,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.supra.bier",
+        "linia": 1889,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.supra.narz",
+        "linia": 1890,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.supra.msc",
+        "linia": 1891,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.supra.rodz",
+        "linia": 1892,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.audi.mian",
+        "linia": 1894,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.audi.dop",
+        "linia": 1895,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.audi.bier",
+        "linia": 1896,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.audi.narz",
+        "linia": 1897,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.audi.msc",
+        "linia": 1898,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.audi.rodz",
+        "linia": 1899,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.ranger.mian",
+        "linia": 1901,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.ranger.dop",
+        "linia": 1902,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.ranger.bier",
+        "linia": 1903,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.ranger.narz",
+        "linia": 1904,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.ranger.msc",
+        "linia": 1905,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.ranger.rodz",
+        "linia": 1906,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.challenger.mian",
+        "linia": 1908,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.challenger.dop",
+        "linia": 1909,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.challenger.bier",
+        "linia": 1910,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.challenger.narz",
+        "linia": 1911,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.challenger.msc",
+        "linia": 1912,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.challenger.rodz",
+        "linia": 1913,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.escalade.mian",
+        "linia": 1915,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.escalade.dop",
+        "linia": 1916,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.escalade.bier",
+        "linia": 1917,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.escalade.narz",
+        "linia": 1918,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.escalade.msc",
+        "linia": 1919,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.escalade.rodz",
+        "linia": 1920,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.lamborghini.mian",
+        "linia": 1922,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.lamborghini.dop",
+        "linia": 1923,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.lamborghini.bier",
+        "linia": 1924,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.lamborghini.narz",
+        "linia": 1925,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.lamborghini.msc",
+        "linia": 1926,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.lamborghini.rodz",
+        "linia": 1927,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.gt_r.mian",
+        "linia": 1929,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.gt_r.dop",
+        "linia": 1930,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.gt_r.bier",
+        "linia": 1931,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.gt_r.narz",
+        "linia": 1932,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.gt_r.msc",
+        "linia": 1933,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.gt_r.rodz",
+        "linia": 1934,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.aztek.mian",
+        "linia": 1936,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.aztek.dop",
+        "linia": 1937,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.aztek.bier",
+        "linia": 1938,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.aztek.narz",
+        "linia": 1939,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.aztek.msc",
+        "linia": 1940,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.aztek.rodz",
+        "linia": 1941,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.hilux.mian",
+        "linia": 1943,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.hilux.dop",
+        "linia": 1944,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.hilux.bier",
+        "linia": 1945,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.hilux.narz",
+        "linia": 1946,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.hilux.msc",
+        "linia": 1947,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.hilux.rodz",
+        "linia": 1948,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.pt_cruiser.mian",
+        "linia": 1950,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.pt_cruiser.dop",
+        "linia": 1951,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.pt_cruiser.bier",
+        "linia": 1952,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.pt_cruiser.narz",
+        "linia": 1953,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.pt_cruiser.msc",
+        "linia": 1954,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.pt_cruiser.rodz",
+        "linia": 1955,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.sebring.mian",
+        "linia": 1957,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.sebring.dop",
+        "linia": 1958,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.sebring.bier",
+        "linia": 1959,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.sebring.narz",
+        "linia": 1960,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.sebring.msc",
+        "linia": 1961,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.sebring.rodz",
+        "linia": 1962,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.cutlass_supreme.mian",
+        "linia": 1964,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.cutlass_supreme.dop",
+        "linia": 1965,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.cutlass_supreme.bier",
+        "linia": 1966,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.cutlass_supreme.narz",
+        "linia": 1967,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.cutlass_supreme.msc",
+        "linia": 1968,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.cutlass_supreme.rodz",
+        "linia": 1969,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.vauxhall.mian",
+        "linia": 1971,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.vauxhall.dop",
+        "linia": 1972,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.vauxhall.bier",
+        "linia": 1973,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.vauxhall.narz",
+        "linia": 1974,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.vauxhall.msc",
+        "linia": 1975,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.vauxhall.rodz",
+        "linia": 1976,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.geo_metro.mian",
+        "linia": 1978,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.geo_metro.dop",
+        "linia": 1979,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.geo_metro.bier",
+        "linia": 1980,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.geo_metro.narz",
+        "linia": 1981,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.geo_metro.msc",
+        "linia": 1982,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.geo_metro.rodz",
+        "linia": 1983,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.ford.mian",
+        "linia": 1985,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.ford.dop",
+        "linia": 1986,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.ford.bier",
+        "linia": 1987,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.ford.narz",
+        "linia": 1988,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.ford.msc",
+        "linia": 1989,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.ford.rodz",
+        "linia": 1990,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.lumina.mian",
+        "linia": 1992,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.lumina.dop",
+        "linia": 1993,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.lumina.bier",
+        "linia": 1994,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.lumina.narz",
+        "linia": 1995,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.lumina.msc",
+        "linia": 1996,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.lumina.rodz",
+        "linia": 1997,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.camry.mian",
+        "linia": 1999,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.camry.dop",
+        "linia": 2000,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.camry.bier",
+        "linia": 2001,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.camry.narz",
+        "linia": 2002,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.camry.msc",
+        "linia": 2003,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.camry.rodz",
+        "linia": 2004,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.century.mian",
+        "linia": 2006,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.century.dop",
+        "linia": 2007,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.century.bier",
+        "linia": 2008,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.century.narz",
+        "linia": 2009,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.century.msc",
+        "linia": 2010,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.century.rodz",
+        "linia": 2011,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.nitro.mian",
+        "linia": 2013,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.nitro.dop",
+        "linia": 2014,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.nitro.bier",
+        "linia": 2015,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.nitro.narz",
+        "linia": 2016,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.nitro.msc",
+        "linia": 2017,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.nitro.rodz",
+        "linia": 2018,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "car_short.uplander.mian",
+        "linia": 2020,
+        "prefiks": "\t*set car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.uplander.dop",
+        "linia": 2021,
+        "prefiks": "\t*set car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.uplander.bier",
+        "linia": 2022,
+        "prefiks": "\t*set car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.uplander.narz",
+        "linia": 2023,
+        "prefiks": "\t*set car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.uplander.msc",
+        "linia": 2024,
+        "prefiks": "\t*set car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "car_short.uplander.rodz",
+        "linia": 2025,
+        "prefiks": "\t*set car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "hunter_car_short.volvo.mian",
+        "linia": 2043,
+        "prefiks": "\t*set hunter_car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "hunter_car_short.volvo.dop",
+        "linia": 2044,
+        "prefiks": "\t*set hunter_car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "hunter_car_short.volvo.bier",
+        "linia": 2045,
+        "prefiks": "\t*set hunter_car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "hunter_car_short.volvo.narz",
+        "linia": 2046,
+        "prefiks": "\t*set hunter_car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "hunter_car_short.volvo.msc",
+        "linia": 2047,
+        "prefiks": "\t*set hunter_car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "hunter_car_short.volvo.rodz",
+        "linia": 2048,
+        "prefiks": "\t*set hunter_car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "hunter_car_short.impala.mian",
+        "linia": 2050,
+        "prefiks": "\t*set hunter_car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "hunter_car_short.impala.dop",
+        "linia": 2051,
+        "prefiks": "\t*set hunter_car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "hunter_car_short.impala.bier",
+        "linia": 2052,
+        "prefiks": "\t*set hunter_car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "hunter_car_short.impala.narz",
+        "linia": 2053,
+        "prefiks": "\t*set hunter_car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "hunter_car_short.impala.msc",
+        "linia": 2054,
+        "prefiks": "\t*set hunter_car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "hunter_car_short.impala.rodz",
+        "linia": 2055,
+        "prefiks": "\t*set hunter_car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "hunter_car_short.buick.mian",
+        "linia": 2057,
+        "prefiks": "\t*set hunter_car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "hunter_car_short.buick.dop",
+        "linia": 2058,
+        "prefiks": "\t*set hunter_car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "hunter_car_short.buick.bier",
+        "linia": 2059,
+        "prefiks": "\t*set hunter_car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "hunter_car_short.buick.narz",
+        "linia": 2060,
+        "prefiks": "\t*set hunter_car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "hunter_car_short.buick.msc",
+        "linia": 2061,
+        "prefiks": "\t*set hunter_car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "hunter_car_short.buick.rodz",
+        "linia": 2062,
+        "prefiks": "\t*set hunter_car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "hunter_car_short.camaro.mian",
+        "linia": 2064,
+        "prefiks": "\t*set hunter_car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "hunter_car_short.camaro.dop",
+        "linia": 2065,
+        "prefiks": "\t*set hunter_car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "hunter_car_short.camaro.bier",
+        "linia": 2066,
+        "prefiks": "\t*set hunter_car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "hunter_car_short.camaro.narz",
+        "linia": 2067,
+        "prefiks": "\t*set hunter_car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "hunter_car_short.camaro.msc",
+        "linia": 2068,
+        "prefiks": "\t*set hunter_car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "hunter_car_short.camaro.rodz",
+        "linia": 2069,
+        "prefiks": "\t*set hunter_car_short_rodz ",
+        "sufiks": ""
+      },
+      {
+        "klucz": "hunter_car_short.jeep.mian",
+        "linia": 2071,
+        "prefiks": "\t*set hunter_car_short_mian \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "hunter_car_short.jeep.dop",
+        "linia": 2072,
+        "prefiks": "\t*set hunter_car_short_dop \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "hunter_car_short.jeep.bier",
+        "linia": 2073,
+        "prefiks": "\t*set hunter_car_short_bier \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "hunter_car_short.jeep.narz",
+        "linia": 2074,
+        "prefiks": "\t*set hunter_car_short_narz \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "hunter_car_short.jeep.msc",
+        "linia": 2075,
+        "prefiks": "\t*set hunter_car_short_msc \"",
+        "sufiks": "\""
+      },
+      {
+        "klucz": "hunter_car_short.jeep.rodz",
+        "linia": 2076,
+        "prefiks": "\t*set hunter_car_short_rodz ",
+        "sufiks": ""
       }
     ]
   }

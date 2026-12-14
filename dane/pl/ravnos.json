@@ -7,7 +7,7 @@
   "L00089": "dzicz",
   "L00091": "Julian",
   "L00093": "pokoje, które zapewnia mi Madrigal",
-  "L00105": "Może to ściągnąć uwagę łowców, ale trzymam się dotychczasowego planu – ${ravnos_desc}. Nie będę skakać w panice z miejsca na miejsce pod okiem Drugiej Inkwizycji.",
+  "L00105": "Może to ściągnąć uwagę łowców, ale trzymam się dotychczasowego planu — ${ravnos_desc}. Nie będę skakać w panice z miejsca na miejsce pod okiem Drugiej Inkwizycji.",
   "L00107": "Zostaniesz przy tym, co znasz. Na razie jednak się stąd wynosisz.",
   "L00111": "Będę płacić za tanie hotele. W sumie sporo mnie to wyniesie, ale wystarczy parę razy okłamać ludzi z recepcji, żeby móc się przemieszczać względnie bezpiecznie.@{em  [Przebiegłość]|}",
   "L00113": "Możesz korzystać z moteli, których nie ma w wykazach, z pokoi wynajmowanych na dzień, a nawet z mieszkań z Airbnb, kiedy trafisz na dobrą cenę. Wystarczy mieć pod ręką fałszywy dowód. A zawsze masz. Dzięki temu wydajesz mniej.",
@@ -24,7 +24,7 @@
   "L00159": "@{at_madrigal Ustalam z Anną regularne płatności po $${ravnos_cost}|Jadę prosto do Madrigal Real Estate i ustalam regularne płatności po $${ravnos_cost}} za korzystanie z kryjówek Camarilli.",
   "L00164": "„Załatwmy to” — mówisz.",
   "L00166": "„Oczywiście” — mówi Anna. Następnie",
-  "L00168": "Na twój widok Anna otwiera laptopa. Wyjaśniasz, czego potrzebujesz, a Anna podaje cenę, której się spodziewasz – $${ravnos_cost}.",
+  "L00168": "Na twój widok Anna otwiera laptopa. Wyjaśniasz, czego potrzebujesz, a Anna podaje cenę, której się spodziewasz — $${ravnos_cost}.",
   "L00170": "„Załatwmy to” — mówisz.",
   "L00172": "Pośredniczka",
   "L00173": "drukuje listę lokali z terminami, w których możesz się w nich zatrzymać. Całość jest oczywiście starannie zaszyfrowana. „Poświęć godzinę na zapamiętanie tej listy, a potem ją zniszcz. Co kilka tygodni wracaj po aktualną zaszyfrowaną listę”."
