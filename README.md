@@ -20,6 +20,7 @@ Nie trzeba instalować żadnych programów, Pythona ani dodatkowych bibliotek.
 4. Instalator sam znajdzie grę na Steamie, zrobi kopię zapasową oryginału i wgra spolszczenie. Po wszystkim uruchom grę normalnie przez Steam.
 
 ---
+<img width="1920" height="1017" alt="image" src="https://github.com/user-attachments/assets/9f009d86-21e5-4116-8d1d-e3c50d5c2092" />
 
 ## Co daje spolszczenie
 
