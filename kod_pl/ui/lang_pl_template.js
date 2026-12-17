@@ -3,7 +3,7 @@
   "use strict";
 
   var STORAGE_KEY = "nr_lang";
-  var NR_PL_VERSION = "1.2";
+  var NR_PL_VERSION = "1.3";
   window.nrPlVersion = NR_PL_VERSION;
   var NR_PL_IMAGES = /*__NR_PL_IMAGES__*/[];
   var NR_PL_IMAGE_MAP = {};

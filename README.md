@@ -1,4 +1,4 @@
-# Vampire: The Masquerade — Night Road (Spolszczenie PL — v1.2)
+# Vampire: The Masquerade — Night Road (Spolszczenie PL — v1.3)
 
 Kompletne, nieoficjalne spolszczenie gry ***Vampire: The Masquerade — Night Road*** (gra podstawowa wraz z dodatkami DLC *Usurpers and Outcasts* oraz *Secrets and Shadows*).
 
@@ -33,6 +33,9 @@ Nie trzeba instalować żadnych programów, Pythona ani dodatkowych bibliotek.
 ---
 
 ## Historia zmian
+
+### v1.3
+- **Poprawki językowe i płci postaci z testów w grze** — poprawiono formy płci gracza w rozmowach z Elin Olivecroną (`5_migrant_camp`) i Dove (`7_halfway_to_dawn`), dopracowano stylistykę wizji z księżycem w Tucson (`last_three_intros`) oraz opis Forda Mustanga z 1973 roku (`tucson`).
 
 ### v1.2
 - **Informacja o wersji w grze** — na ekranie `Menu → Ustawienia` dodano wyświetlanie aktualnej wersji spolszczenia (`v1.2`).
